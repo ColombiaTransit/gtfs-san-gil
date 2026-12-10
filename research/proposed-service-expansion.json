@@ -1,5 +1,5 @@
 {
-  "status": "proposed_for_editor_review_not_enabled",
+  "status": "editor_service_assumptions_approved_not_enabled",
   "base_profile": "data/service-profile.json",
   "calendar_policy": "Use existing calendar day types and python-holidays CO; national holidays replace normal weekday/Saturday service with Sunday service.",
   "work_windows": {
@@ -40,7 +40,13 @@
         "sunday_holiday": 10
       },
       "runtime_minutes": 74,
-      "runtime_method": "ceil(55 * 13.67966 / 10.2); historical implied commercial speed, unverified"
+      "runtime_method": "ceil(55 * 13.67966 / 10.2); historical implied commercial speed, unverified",
+      "operation_review": {
+        "status": "operator_advertised_2026",
+        "source": "https://cootraguanenta.com/servicios/",
+        "decision": "eligible_for_provisional_editor_expansion",
+        "caveat": "Current route alignment not independently verified."
+      }
     },
     {
       "route_key": "cootraguanenta-terminal",
@@ -64,7 +70,13 @@
       },
       "runtime_minutes": 49,
       "runtime_method": "ceil(50 * 12.98595 / 13.4); conditional on route identity",
-      "identity_status": "historical Terminal/San Martín equivalence unconfirmed"
+      "identity_status": "historical Terminal/San Martín equivalence unconfirmed",
+      "operation_review": {
+        "status": "modern_san_martin_operator_advertised_2026",
+        "source": "https://cootraguanenta.com/servicios/",
+        "decision": "eligible_for_provisional_editor_expansion_with_identity_warning",
+        "caveat": "Historic Terminal shape correspondence to modern San Martín remains unverified."
+      }
     },
     {
       "route_key": "cootrafonce-paloblanca",
@@ -87,7 +99,17 @@
         "sunday_holiday": 10
       },
       "runtime_minutes": 62,
-      "runtime_method": "ceil(58 * 23.51683 / 22.3); includes proposed 2026 extension connections"
+      "runtime_method": "ceil(58 * 23.51683 / 22.3); includes proposed 2026 extension connections",
+      "operation_review": {
+        "status": "operator_announced_expansion_2026",
+        "source": "https://www.govserv.org/CO/San-Gil/100896592625942/Cootrafonce-LTDA",
+        "dates": [
+          "2026-08-05",
+          "2026-08-10"
+        ],
+        "decision": "eligible_for_provisional_editor_expansion",
+        "caveat": "No independent field observation; reconstructed connectors unconfirmed."
+      }
     },
     {
       "route_key": "cootrafonce-bella-isla",
@@ -111,7 +133,13 @@
       },
       "runtime_minutes": 72,
       "runtime_method": "ceil(21.44703 / 18 * 60); assumed 18 km/h",
-      "operation_status": "current operation unconfirmed"
+      "operation_status": "current operation unconfirmed",
+      "operation_review": {
+        "status": "historical_only_current_service_unconfirmed",
+        "source": "PMM p154 and p157; municipal PDM 2024–2027 p47 requests better public transport for Bella Isla",
+        "decision": "hold_out_of_active_feed_pending_confirmation",
+        "caveat": "No route-specific recent operator announcement found. Not evidence of discontinuation."
+      }
     }
   ],
   "notes": [
@@ -119,5 +147,7 @@
     "This proposal is not enabled in the GTFS generator. No publication or operational claim.",
     "Frequency bands refer to departures from first anchor; end exclusive. Last arrival may be later.",
     "Current service windows, weekday/weekend differences, peak frequencies and actual runtime need confirmation."
-  ]
+  ],
+  "approval_date": "2026-12-10",
+  "approval_scope": "User approved proposed service windows, headways and runtimes for editor modeling; not confirmation of current operations."
 }
