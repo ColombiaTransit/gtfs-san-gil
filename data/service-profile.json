@@ -1,0 +1,61 @@
+{
+  "status": "editor_draft_estimated",
+  "timezone": "America/Bogota",
+  "calendar_start": "2026-12-10",
+  "calendar_end": "2027-12-31",
+  "commercial_speed_kmh": 18,
+  "holiday_country": "CO",
+  "continuous_pickup": 0,
+  "continuous_drop_off": 0,
+  "profiles": {
+    "weekday": {
+      "days": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "start": "06:00",
+      "end": "19:00",
+      "headway_minutes": 15
+    },
+    "saturday": {
+      "days": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "start": "06:00",
+      "end": "18:00",
+      "headway_minutes": 15
+    },
+    "sunday_holiday": {
+      "days": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "start": "06:00",
+      "end": "19:00",
+      "headway_minutes": 15
+    }
+  },
+  "notes": [
+    "User accepted proceeding with provisional schedule and continuous boarding model; actual authorization and PM interpretation unverified.",
+    "18 km/h is a draft modeling assumption, not measured travel time.",
+    "Frequency end is exclusive and describes departures from the first anchor; last arrival may occur later.",
+    "Colombian holidays replace weekday/Saturday service with Sunday service.",
+    "Original geometry retained; three local wrong-way zones unresolved."
+  ]
+}
