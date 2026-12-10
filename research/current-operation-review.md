@@ -1,0 +1,15 @@
+# Current operation review — 2026-12-10
+
+The user approved the proposed editor service model on 2026-12-10. This approval does not verify its factual schedule values. Existing four Cotrasangil routes remain unchanged.
+
+## Cootraguanentá
+The indexed official services page https://cootraguanenta.com/servicios/ lists available urban routes 1 José Antonio Galán and 2 San Martín. Indexed home page https://cootraguanenta.com/ also describes both as established urban collective passenger services and displays news dated February 24, 2026. Site hosting remains suspended in prior direct checks. Operator route existence is strongly supported, not a live service observation. Modern San Martín/Almendros map correspondence to the reconstructed historical Terminal circuit remains unresolved. The 2024-04-15 local report https://www.vanguardia.com/santander/guanenta/2024/04/15/proponen-medidas-para-mejorar-la-seguridad-en-el-transporte-publico-en-san-gil/ quotes Cootraguanentá management discussing nighttime driver safety in Coovip and José Antonio Galán; police support planned 18:00–22:00 does not establish a timetable.
+
+## Cootrafonce
+Operator posts reproduced at https://www.govserv.org/CO/San-Gil/100896592625942/Cootrafonce-LTDA dated 2026-08-05 and 2026-08-10 announce expansion of Paloblanca, invite residents to use it and describe a video of the changes implemented. Supports current operation and announced implementation, but not independent confirmation of every reconstructed connector or exact current alignment.
+
+Bella Isla: historical PMM p154/p157 identifies the route and 30 min headway. PDM 2024–2027 p47 (PDF p48) explicitly includes improving public transport for Bella Isla as a community proposal: https://sangil.gov.co/loader.php?idFile=25751&lFuncion=exposeDocument&lServicio=Tools2&lTipo=descargas#page=48 . Indexed full PDF text inspected; page screenshot failed. This is a demand/quality improvement proposal, not proof of continued operation of the independent Cootrafonce route. PBOT reproduces PMM 2014 data, so its recent indexing/publication is not new operating evidence. No recent route-specific operator notice, schedule or observation located despite searches of Spanish local media, council and operator listings. No cancellation established either.
+
+Municipal transit contact from https://www.sangil.gov.co/publicaciones/3105/alcaldia-de-san-gil-atendio-requerimientos-de-habitantes-en-el-bella-isla/ : transito@sangil.gov.co; WhatsApp +57 3204988241. Cootrafonce social mirror lists telephone +57 607 722 0423, also taxi booking numbers; prefer asking explicitly about urban bus route, not taxi availability.
+
+Decision: seven routes supported by operator/app evidence for provisional editor scope, including three newer candidates; Bella Isla retained as historical geometry and approved conditional 30-minute schedule, held out of active feed pending confirmation. San Martín route exists as advertised, but historic Terminal identity and geometry must be marked provisional. No change to generator, stops, geometry or publication in this review. No live dispatch or exact current frequencies verified.
