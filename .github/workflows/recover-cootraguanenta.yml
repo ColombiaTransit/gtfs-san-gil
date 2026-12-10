@@ -1,0 +1,27 @@
+name: Recover Cootraguanenta archived route maps
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/recover-cootraguanenta.yml'
+      - 'scripts/recover_cootraguanenta.py'
+permissions:
+  contents: read
+jobs:
+  recover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python scripts/recover_cootraguanenta.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: cootraguanenta-wayback-review
+          path: archive-review/
+          retention-days: 7
+          if-no-files-found: warn
