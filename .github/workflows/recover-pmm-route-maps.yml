@@ -1,0 +1,31 @@
+name: Recover San Gil historical route maps
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/recover-pmm-route-maps.yml'
+      - 'scripts/recover_pmm_route_maps.py'
+permissions:
+  contents: read
+jobs:
+  recover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install beautifulsoup4==4.13.4 pymupdf
+      - run: python scripts/recover_pmm_route_maps.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: san-gil-historical-map-review
+          path: |
+            pmm-route-review/summary.json
+            pmm-route-review/page-*.png
+            pmm-route-review/page-*.txt
+          retention-days: 7
+          if-no-files-found: warn
