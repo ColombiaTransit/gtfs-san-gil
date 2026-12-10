@@ -25,3 +25,16 @@ The validated 1251.94 m extension starts within 5.74 m of the historical Palobla
 Sampled every 150 m, select nearest eligible OSM road within 25 m with absolute tangent dot >=0.8; retain way ID and projected offset in data/cootrafonce-historical-anchor-candidates.csv. Paloblanca 107 anchors, 37 missed samples, max interval 900 m, first source anchor at 600 m; Bella Isla 83 anchors, 40 missed, max interval 1200 m. Test source and reverse sequences via GraphHopper bus, 10 anchors per request, shared endpoint between chunks. This is proposal generation only. Missing terminal and gaps, routing deviations and 2026 insertion remain open. No existing Cotrasangil shape or GTFS changed.
 
 Annex p262 is an example bus bay design, not an installed stop inventory. Latest municipal download attempt 48490825477 reached a validation HTML page, no PDF; original uploaded PDF remains the reproducible input. No current legal boarding or service evidence added.
+
+## GraphHopper routing results
+
+Run 48495929822 succeeded, artifact 16376287837. Four joined proposals, no failed requests, zero measured chunk endpoint gaps and zero sampled reverse/off-network observations. Compare bidirectional nearest distances every 20 m to the extracted historical centerline, cropped to covered chainages (Paloblanca 600–21315 m; Bella Isla 0–18182.59 m).
+
+| Route | Order | Routed length m | Historic→proposal P95 m | Proposal→historic P95 m | Chunks outside length ratio | Historic→proposal within 50m | Proposal→historic within 50m |
+|---|---|---:|---:|---:|---:|---:|---:|
+| Paloblanca | source | 25763.01 | 46.83 | 79.54 | 2 | 97.1% | 89.6% |
+| Paloblanca | reverse | 21897.75 | 70.62 | 43.96 | 0 | 92.1% | 95.9% |
+| Bella Isla | source | 23694.76 | 53.58 | 73.67 | 2 | 93.6% | 87.8% |
+| Bella Isla | reverse | 22512.58 | 54.83 | 72.51 | 1 | 93.3% | 89.2% |
+
+Paloblanca reverse is the more economical working candidate (5.7% longer than the covered historical interval), but misses some historical corridors and 600 m near the terminal. Bella Isla reverse is shorter but still 23.8% longer than the historical centerline. Neither is accepted as a current trip. Investigate substantive detours and extension attachment only. Keep the four Cotrasangil shapes unchanged.
