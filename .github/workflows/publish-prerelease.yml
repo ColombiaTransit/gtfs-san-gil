@@ -1,0 +1,69 @@
+name: Publish San Gil editor prerelease
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/publish-prerelease.yml'
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: san-gil-editor-prerelease
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: san-gil-editor-gtfs
+          run-id: 48546002522
+          github-token: ${{ github.token }}
+          path: validated-editor
+      - name: Check approved editor artifact
+        run: |
+          python - <<'PY'
+          import csv, json, zipfile, io
+          from pathlib import Path
+          p=Path('validated-editor')
+          check=json.loads((p/'expansion-check.json').read_text())
+          assert check['status']=='passed'
+          assert check['original_cottrasangil_tables_unchanged'] and check['bella_isla_excluded']
+          with zipfile.ZipFile(p/'gtfs-san-gil-editor-draft.zip') as z:
+              assert z.testzip() is None
+              routes=list(csv.DictReader(io.StringIO(z.read('routes.txt').decode('utf-8-sig'))))
+              agencies=list(csv.DictReader(io.StringIO(z.read('agency.txt').decode('utf-8-sig'))))
+              assert len(routes)==7 and len(agencies)==3
+              assert not any('bella' in r['route_id'].lower() for r in routes)
+          PY
+          cp validated-editor/gtfs-san-gil-editor-draft.zip gtfs-san-gil.zip
+          sha256sum gtfs-san-gil.zip > gtfs-san-gil.zip.sha256
+      - name: Publish versioned prerelease
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: v0.1.0
+        run: |
+          set -euo pipefail
+          if gh release view "$TAG" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            echo "Release already exists; refusing to overwrite versioned assets."
+            exit 0
+          fi
+          cat > release-notes.md <<'EOF'
+          First provisional editor GTFS for San Gil, Santander, Colombia.
+
+          - 7 circular route candidates, 3 operators, 9 provisional stops, 21 trip templates.
+          - Cotrasangil: La Libertad, Mateguadua, Tierrero, Villa Olímpica.
+          - Cootraguanentá: José Antonio Galán and historical Terminal / possible San Martín–Almendros.
+          - Cootrafonce: Paloblanca, including the 2026 extension candidate.
+          - Bella Isla excluded pending confirmation of current operation.
+          - Estimated 10/15-minute headways; provisional service windows; Colombian holiday calendar.
+          - MobilityData validator 9.0.1: 0 errors, 22 warnings in source build.
+
+          **For editor review only. Not a verified passenger timetable.** Historical reconstructed alignments, boarding permissions, terminal positions, service times and source reuse clearance remain unresolved. Terminal/San Martín correspondence is unconfirmed. OpenStreetMap contributors (ODbL).
+
+          Source build: https://github.com/ColombiaTransit/gtfs-san-gil/actions/runs/48546002522
+          EOF
+          gh release create "$TAG" gtfs-san-gil.zip gtfs-san-gil.zip.sha256 --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "San Gil GTFS v0.1.0 – editor prerelease" --notes-file release-notes.md --prerelease --latest=false
