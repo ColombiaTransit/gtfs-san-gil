@@ -1,0 +1,9 @@
+app_id,role,stop_id,stop_name,lat,lon,osm_way,nearest_road_m,status
+2,start,sg-2-terminal,Barrio La Libertad,6.558121613877014,-73.15156862139702,813229359,2.35,route_endpoint_unverified_boarding
+2,end,sg-2-terminal,Barrio La Libertad,6.558104959764189,-73.1515884026885,813229359,0.05,route_endpoint_unverified_boarding
+3,start,sg-3-terminal,Mateguadua,6.5226687458570485,-73.12525648623705,936191738,7.22,route_endpoint_unverified_boarding
+3,end,sg-3-terminal,Mateguadua,6.52265775336286,-73.12528364360332,936191738,4.17,route_endpoint_unverified_boarding
+4,start,sg-4-start,Mesón del Cuchicute,6.55201251488574,-73.15607842057943,24669996,0.75,route_endpoint_unverified_boarding
+4,end,sg-4-end,Comfenalco,6.552027170684123,-73.15610021352768,24669996,2.15,route_endpoint_unverified_boarding
+5,start,sg-5-terminal,El Jovito,6.553631311831154,-73.14641039818525,430050383,0.63,route_endpoint_unverified_boarding
+5,end,sg-5-terminal,El Jovito,6.553709919944142,-73.14641676843166,430050383,0.25,route_endpoint_unverified_boarding
