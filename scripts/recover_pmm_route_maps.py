@@ -2,17 +2,24 @@
 import hashlib,json,re
 from pathlib import Path
 from urllib.parse import urljoin,urlsplit
-from urllib.request import Request,urlopen
+from urllib.request import Request,build_opener,HTTPCookieProcessor
+from http.cookiejar import CookieJar
 from bs4 import BeautifulSoup
 import fitz
 OUT=Path("pmm-route-review");OUT.mkdir(exist_ok=True)
+DIRECT="https://sangil.gov.co/loader.php?lServicio=Tools2&lTipo=descargas&lFuncion=descargar&idFile=bEORGlMOK4VPzINaazQ0rzpqajU5V3c9PQ"
 PAGES=["https://sangil.gov.co/documentos/1774/planes-sectoriales/",
+DIRECT,
 "https://www.sangil.gov.co/documentos/1774/planes-sectoriales/",
 "https://pdfcoffee.com/plan-maestro-de-movilidad-para-el-municipio-de-san-gil-5-pdf-free.html",
 "https://pdfcoffee.com/download/plan-maestro-de-movilidad-para-el-municipio-de-san-gil-5-pdf-free.html"]
 MAX=150*1024*1024
+OPENER=build_opener(HTTPCookieProcessor(CookieJar()))
 def get(url,limit):
-    with urlopen(Request(url,headers={"User-Agent":"ColombiaTransit-SanGil-Research/1.0","Accept":"application/pdf,text/html,*/*"}),timeout=90) as r:
+    headers={"User-Agent":"ColombiaTransit-SanGil-Research/1.0","Accept":"application/pdf,text/html,*/*"}
+    if urlsplit(url).hostname in ("sangil.gov.co","www.sangil.gov.co"):
+        headers["Referer"]="https://sangil.gov.co/documentos/1774/planes-sectoriales/"
+    with OPENER.open(Request(url,headers=headers),timeout=90) as r:
         raw=r.read(limit+1)
         if len(raw)>limit:raise ValueError("size limit")
         return raw,r.geturl(),r.headers.get("Content-Type","")
