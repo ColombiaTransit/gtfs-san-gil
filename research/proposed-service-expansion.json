@@ -1,0 +1,123 @@
+{
+  "status": "proposed_for_editor_review_not_enabled",
+  "base_profile": "data/service-profile.json",
+  "calendar_policy": "Use existing calendar day types and python-holidays CO; national holidays replace normal weekday/Saturday service with Sunday service.",
+  "work_windows": {
+    "weekday": [
+      "06:00",
+      "19:00"
+    ],
+    "saturday": [
+      "06:00",
+      "18:00"
+    ],
+    "sunday_holiday": [
+      "06:00",
+      "19:00"
+    ]
+  },
+  "work_window_source": "Inherited provisional Cotrasangil windows; not observed for either additional operator. 2017 council discussion reported no San Martin service by 18:00, so its evening coverage needs specific confirmation.",
+  "frequency_policy": "Use upper endpoint (10 min) of historical 5–10 min range throughout day; no proven peak, Saturday or Sunday differentiation. Bella Isla retain historical 30 min. All are provisional, not verified current operation.",
+  "routes": [
+    {
+      "route_key": "cootraguanenta-galan",
+      "agency_id": "cootraguanenta",
+      "name": "José Antonio Galán – Ciudadela",
+      "geometry_run": 48502122223,
+      "length_m": 13679.66,
+      "historical_authorized": {
+        "source": "PMM p154 table 26",
+        "length_km": 10.2,
+        "runtime_min": 55,
+        "headway_range_min": [
+          5,
+          10
+        ]
+      },
+      "headway_minutes": {
+        "weekday": 10,
+        "saturday": 10,
+        "sunday_holiday": 10
+      },
+      "runtime_minutes": 74,
+      "runtime_method": "ceil(55 * 13.67966 / 10.2); historical implied commercial speed, unverified"
+    },
+    {
+      "route_key": "cootraguanenta-terminal",
+      "agency_id": "cootraguanenta",
+      "name": "Terminal (possible San Martín – Almendros)",
+      "geometry_run": 48502122223,
+      "length_m": 12985.95,
+      "historical_authorized": {
+        "source": "PMM p154 table 26, conditional identity",
+        "length_km": 13.4,
+        "runtime_min": 50,
+        "headway_range_min": [
+          5,
+          10
+        ]
+      },
+      "headway_minutes": {
+        "weekday": 10,
+        "saturday": 10,
+        "sunday_holiday": 10
+      },
+      "runtime_minutes": 49,
+      "runtime_method": "ceil(50 * 12.98595 / 13.4); conditional on route identity",
+      "identity_status": "historical Terminal/San Martín equivalence unconfirmed"
+    },
+    {
+      "route_key": "cootrafonce-paloblanca",
+      "agency_id": "cootrafonce",
+      "name": "Paloblanca",
+      "geometry_run": 48500914016,
+      "length_m": 23516.83,
+      "historical_authorized": {
+        "source": "PMM p154 table 26",
+        "length_km": 22.3,
+        "runtime_min": 58,
+        "headway_range_min": [
+          5,
+          10
+        ]
+      },
+      "headway_minutes": {
+        "weekday": 10,
+        "saturday": 10,
+        "sunday_holiday": 10
+      },
+      "runtime_minutes": 62,
+      "runtime_method": "ceil(58 * 23.51683 / 22.3); includes proposed 2026 extension connections"
+    },
+    {
+      "route_key": "cootrafonce-bella-isla",
+      "agency_id": "cootrafonce",
+      "name": "Bella Isla",
+      "geometry_run": 48500914016,
+      "length_m": 21447.03,
+      "historical_authorized": {
+        "source": "PMM p154 table 26",
+        "length_km": null,
+        "runtime_min": null,
+        "headway_range_min": [
+          30,
+          30
+        ]
+      },
+      "headway_minutes": {
+        "weekday": 30,
+        "saturday": 30,
+        "sunday_holiday": 30
+      },
+      "runtime_minutes": 72,
+      "runtime_method": "ceil(21.44703 / 18 * 60); assumed 18 km/h",
+      "operation_status": "current operation unconfirmed"
+    }
+  ],
+  "notes": [
+    "No changes to existing four Cotrasangil profiles, stop assignments or geometry.",
+    "This proposal is not enabled in the GTFS generator. No publication or operational claim.",
+    "Frequency bands refer to departures from first anchor; end exclusive. Last arrival may be later.",
+    "Current service windows, weekday/weekend differences, peak frequencies and actual runtime need confirmation."
+  ]
+}
