@@ -1,0 +1,7 @@
+sequence,way_id,from_node,to_node,street,anchor
+1,176073759,2687242259,2780714259,Carrera 5,Colegio La Presentación (Calle 8A)
+2,176073759,2780714259,1866355246,Carrera 5,Hospital (Calle 10)
+3,176073759,1866355246,4042210281,Carrera 5,Calle 11
+4,429661322,4042210281,4042210279,Calle 11,Coliseo / Carrera 3
+5,424997265,4042210279,2542452981,Carrera 3,Calle 8A
+6,247342498,2542452981,2542452989,Carrera 3,Parroquia San Juan de Dios (Calle 6A)
