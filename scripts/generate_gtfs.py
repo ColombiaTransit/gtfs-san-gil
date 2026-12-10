@@ -1,4 +1,4 @@
-"""Build a limited editor-only GTFS from source circuits and provisional anchors."""
+"""Build the seven-route editor draft, preserving the original four Cotrasangil patterns."""
 import csv,json,math,zipfile,hashlib
 from pathlib import Path
 from datetime import date
@@ -30,6 +30,28 @@ def main():
     raw=(ROOT/"osm-review/source_circuits.geojson").read_bytes()
     shapes={f["properties"]["app_id"]:f for f in json.loads(raw)["features"]}
     if set(shapes)!={"2","3","4","5"} or len(anchors)!=8:raise ValueError("Unexpected source snapshot")
+    expansion=json.loads((ROOT/"research/proposed-service-expansion.json").read_text())
+    if not expansion["status"].startswith("editor_service_assumptions_approved"):raise ValueError("Unapproved expansion profile")
+    selected={r["route_key"]:r for r in expansion["routes"] if r["operation_review"]["decision"].startswith("eligible_for_provisional_editor_expansion")}
+    if set(selected)!={"cootraguanenta-galan","cootraguanenta-terminal","cootrafonce-paloblanca"}:raise ValueError("Unexpected active expansion routes")
+    geometry_sources=[
+        ("cootraguanenta-review/review.geojson","cootraguanenta-galan",lambda p:p.get("route")=="galan-reverse" and p.get("screen_pass") is True,"Calle 4A Sur / Carrera 27 (referencia)"),
+        ("cootraguanenta-review/review.geojson","cootraguanenta-terminal",lambda p:p.get("route")=="terminal-reverse" and p.get("screen_pass") is True,"Terminal de Transportes (referencia)"),
+        ("cootrafonce-refined-review/review.geojson","cootrafonce-paloblanca",lambda p:p.get("kind")=="composite_review" and p.get("route")=="Paloblanca" and p.get("status")=="editor_review_candidate_not_current_service","Paloblanca (referencia)")
+    ]
+    extra_hashes={}
+    for path,rid,match,anchor_name in geometry_sources:
+        blob=(ROOT/path).read_bytes();extra_hashes[path]=hashlib.sha256(blob).hexdigest()
+        found=[f for f in json.loads(blob)["features"] if match(f["properties"])]
+        if len(found)!=1:raise ValueError(f"Missing or ambiguous reviewed geometry: {rid}")
+        f=found[0];pp=f["geometry"]["coordinates"]
+        g=transform(PROJ,LineString(pp))
+        if abs(g.length-selected[rid]["length_m"])>1 or Point(g.coords[0]).distance(Point(g.coords[-1]))>10:raise ValueError(f"Geometry snapshot mismatch: {rid}")
+        if f["properties"].get("reverse_samples")!=0 or f["properties"].get("off_network_samples")!=0:raise ValueError(f"Geometry screen failed: {rid}")
+        shapes[rid]={"geometry":f["geometry"],"properties":{"name":selected[rid]["name"],"app_id":rid}}
+        # Route anchors are not a physical stop survey. Keep stable IDs, one per circuit.
+        for role,xy in (("start",pp[0]),("end",pp[-1])):
+            anchors.append({"app_id":rid,"role":role,"stop_id":f"sg-{rid}-terminal","stop_name":anchor_name,"lat":xy[1],"lon":xy[0],"status":"historical_dispatch_reference_unverified_boarding"})
     profiles=cfg["profiles"];cal=[];exc=[];holiday_rows=[]
     days=["monday","tuesday","wednesday","thursday","friday","saturday","sunday"]
     for service,p in profiles.items():
@@ -50,7 +72,7 @@ def main():
         g=transform(PROJ,LineString(pp));shape_id=f"sg-{rid}-circuit"
         rr={a["role"]:a for a in anchors if a["app_id"]==rid}
         if set(rr)!={"start","end"}:raise ValueError("Missing endpoints")
-        route_rows.append({"route_id":f"sg-{rid}","agency_id":"cotrasangil","route_short_name":"","route_long_name":f["properties"]["name"].removeprefix("Ruta "),"route_type":3,"continuous_pickup":cfg["continuous_pickup"],"continuous_drop_off":cfg["continuous_drop_off"],"route_desc":"Borrador de revisión; horarios y lugares de ascenso/descenso estimados."})
+        route_rows.append({"route_id":f"sg-{rid}","agency_id":selected[rid]["agency_id"] if rid in selected else "cotrasangil","route_short_name":"","route_long_name":f["properties"]["name"].removeprefix("Ruta "),"route_type":3,"continuous_pickup":cfg["continuous_pickup"],"continuous_drop_off":cfg["continuous_drop_off"],"route_desc":("Borrador: geometría histórica reconstruida; equivalencia con San Martín sin confirmar; horarios estimados." if rid=="cootraguanenta-terminal" else "Borrador: geometría reconstruida y horarios estimados; recorrido actual sin verificar." if rid in selected else "Borrador de revisión; horarios y lugares de ascenso/descenso estimados.")})
         along=0;last=None;seq=0
         for xy,(x,y) in zip(pp,g.coords):
             if last:
@@ -75,23 +97,27 @@ def main():
             add_stop(sid,c["name"],c["lat"],c["lon"],"Paradero OSM; asignación a rutas pendiente de confirmación.")
             pattern.append((s,sid))
         pattern.sort()
-        duration=round(along/speed)
-        qa.append({"app_id":rid,"length_m":round(along,2),"estimated_runtime_min":round(duration/60,2),"pattern_stops":len(pattern),"geometry_status":"unresolved_direction_conflicts" if rid in ("3","4") else "screened_original","stop_status":"provisional"})
+        duration=selected[rid]["runtime_minutes"]*60 if rid in selected else round(along/speed)
+        qa.append({"app_id":rid,"length_m":round(along,2),"estimated_runtime_min":round(duration/60,2),"pattern_stops":len(pattern),"geometry_status":"historical_reconstructed_editor_candidate" if rid in selected else "unresolved_direction_conflicts" if rid in ("3","4") else "screened_original","stop_status":"provisional"})
         for service,p in profiles.items():
             tid=f"sg-{rid}-{service}"
             trips.append({"route_id":f"sg-{rid}","service_id":service,"trip_id":tid,"shape_id":shape_id,"direction_id":0})
             for i,(s,sid) in enumerate(pattern):
-                t=clock(round(s/speed))
+                t=clock(round(s/along*duration) if rid in selected else round(s/speed))
                 times.append({"trip_id":tid,"arrival_time":t,"departure_time":t,"stop_id":sid,"stop_sequence":i+1,"pickup_type":1 if i==len(pattern)-1 else 0,"drop_off_type":1 if i==0 else 0,"shape_dist_traveled":round(s,3),"timepoint":0})
-            freq.append({"trip_id":tid,"start_time":clock(parse(p["start"])),"end_time":clock(parse(p["end"])),"headway_secs":p["headway_minutes"]*60,"exact_times":0})
+            window=expansion["work_windows"][service] if rid in selected else [p["start"],p["end"]]
+            headway=selected[rid]["headway_minutes"][service] if rid in selected else p["headway_minutes"]
+            if parse(window[0])>=parse(window[1]) or headway<=0:raise ValueError("Invalid route-specific frequency band")
+            freq.append({"trip_id":tid,"start_time":clock(parse(window[0])),"end_time":clock(parse(window[1])),"headway_secs":headway*60,"exact_times":0})
     agency=[{"agency_id":"cotrasangil","agency_name":"Cotrasangil","agency_url":"https://cotrasangil.com/contenido/rutas-san-gil","agency_timezone":cfg["timezone"],"agency_lang":"es"}]
-    info=[{"feed_publisher_name":"ColombiaTransit - borrador","feed_publisher_url":"https://github.com/ColombiaTransit/gtfs-san-gil","feed_lang":"es","feed_start_date":start.strftime("%Y%m%d"),"feed_end_date":end.strftime("%Y%m%d"),"feed_version":"editor-draft-20261210"}]
+    agency.extend([{"agency_id":"cootraguanenta","agency_name":"Cootraguanentá","agency_url":"https://cootraguanenta.com/servicios/","agency_timezone":cfg["timezone"],"agency_lang":"es"},{"agency_id":"cootrafonce","agency_name":"Cootrafonce","agency_url":"https://cootrafonce.com/","agency_timezone":cfg["timezone"],"agency_lang":"es"}])
+    info=[{"feed_publisher_name":"ColombiaTransit - borrador","feed_publisher_url":"https://github.com/ColombiaTransit/gtfs-san-gil","feed_lang":"es","feed_start_date":start.strftime("%Y%m%d"),"feed_end_date":end.strftime("%Y%m%d"),"feed_version":"editor-draft-20261210-seven-routes"}]
     tables={"agency.txt":agency,"routes.txt":route_rows,"stops.txt":list(stops.values()),"shapes.txt":shape_rows,"trips.txt":trips,"stop_times.txt":times,"frequencies.txt":freq,"calendar.txt":cal,"calendar_dates.txt":exc,"feed_info.txt":info}
-    if (len(stops),len(trips),len(times),len(freq))!=(6,12,30,12):raise ValueError("Unexpected editor draft counts")
+    if (len(stops),len(trips),len(times),len(freq))!=(9,21,48,21):raise ValueError("Unexpected editor draft counts")
     for n,r in tables.items():write(folder/n,r)
     with zipfile.ZipFile(OUT/"gtfs-san-gil-editor-draft.zip","w",zipfile.ZIP_DEFLATED) as z:
         for n in sorted(tables):z.write(folder/n,n)
     write(OUT/"pattern-review.csv",qa);write(OUT/"colombian-holidays.csv",holiday_rows)
-    summary={"status":cfg["status"],"table_counts":{n:len(r) for n,r in tables.items()},"geometry_sha256":hashlib.sha256(raw).hexdigest(),"patterns":qa,"holiday_count":len(holiday_rows),"assumptions":cfg,"limitations":"Editor only; four Cotrasangil routes, not complete city service. Unverified continuous boarding authorization, terminal positions, service times and source reuse rights. No public release."}
+    summary={"status":cfg["status"],"table_counts":{n:len(r) for n,r in tables.items()},"geometry_sha256":hashlib.sha256(raw).hexdigest(),"expansion_geometry_sha256":extra_hashes,"approved_expansion":expansion,"patterns":qa,"holiday_count":len(holiday_rows),"assumptions":cfg,"limitations":"Editor only; seven route candidates, Bella Isla excluded. Historical Terminal/San Martin identity, modern alignments, continuous boarding authorization, terminal positions, service times and source reuse rights unverified. No public release."}
     (OUT/"build-summary.json").write_text(json.dumps(summary,ensure_ascii=False,indent=2));print(json.dumps(summary,ensure_ascii=False,indent=2))
 if __name__=="__main__":main()
