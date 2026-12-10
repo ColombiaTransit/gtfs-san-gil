@@ -1,0 +1,43 @@
+name: Audit San Gil roads and stops
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/audit-osm.yml'
+      - 'scripts/audit_osm.py'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install shapely==2.1.2 pyproj==3.7.2
+      - uses: actions/download-artifact@v4
+        with:
+          name: san-gil-infobusetas-research
+          run-id: 48484572232
+          github-token: ${{ github.token }}
+          path: san-gil-research
+      - name: Fetch private Overpass and audit original circuits
+        env:
+          API_OVERPASS: ${{ vars.API_OVERPASS }}
+          CF_ACCESS_CLIENT_ID: ${{ secrets.CF_ACCESS_CLIENT_ID }}
+          CF_ACCESS_CLIENT_SECRET: ${{ secrets.CF_ACCESS_CLIENT_SECRET }}
+        run: |
+          if [ -n "$API_OVERPASS" ]; then echo "::add-mask::$API_OVERPASS"; fi
+          python -m py_compile scripts/audit_osm.py
+          python scripts/audit_osm.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: san-gil-osm-review
+          path: osm-review/
+          if-no-files-found: warn
+          retention-days: 7
