@@ -1,0 +1,47 @@
+name: Review San Gil local direction conflicts
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/review-local-conflicts.yml'
+      - 'scripts/review_local_conflicts.py'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install shapely==2.1.2 pyproj==3.7.2
+      - uses: actions/download-artifact@v4
+        with:
+          name: san-gil-infobusetas-research
+          run-id: 48484572232
+          github-token: ${{ github.token }}
+          path: san-gil-research
+      - uses: actions/download-artifact@v4
+        with:
+          name: san-gil-osm-review
+          run-id: 48485103229
+          github-token: ${{ github.token }}
+          path: osm-review
+      - name: Review three local conflict zones using bus routing
+        env:
+          GRAPHHOPPER_URL: ${{ vars.GRAPHHOPPER_URL }}
+        run: |
+          if [ -n "$GRAPHHOPPER_URL" ]; then echo "::add-mask::$GRAPHHOPPER_URL"; fi
+          python -m py_compile scripts/review_local_conflicts.py
+          python scripts/review_local_conflicts.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: san-gil-local-conflict-review
+          path: local-review/
+          if-no-files-found: warn
+          retention-days: 7
