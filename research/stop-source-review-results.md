@@ -1,0 +1,5 @@
+# Municipal stop inventory retrieval — 2026-12-10
+
+Run [48486121821](https://github.com/ColombiaTransit/gtfs-san-gil/actions/runs/48486121821) completed successfully; 16 pages received, zero candidate download links and zero files recovered. Artifact 16371868495 expires 2026-12-17. This is a negative retrieval result, not evidence that no inventory exists: the script inspected matching HTML anchors and may miss dynamically loaded documents or generic download labels.
+
+No new stop coordinates. Retain the six OSM objects and historical location leads from previous research, without assuming regional platforms serve urban routes. Historical PMM/PBOT and council evidence documents informal boarding but not universal legal permission. Proposed editor-only approach: use continuous pickup/drop-off as an explicit provisional assumption only if accepted, anchor trips at identifiable endpoints and evidenced boarding locations, do not manufacture a regular grid of stops. Keep original route geometry and unresolved direction conflicts documented. Verify operating windows and other operators before publication. No public timetable or new stop assignments created.
