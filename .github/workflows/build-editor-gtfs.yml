@@ -1,0 +1,54 @@
+name: Build San Gil editor GTFS
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/build-editor-gtfs.yml'
+      - 'scripts/generate_gtfs.py'
+      - 'data/**'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  editor-draft:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install shapely==2.1.2 pyproj==3.7.2 'holidays>=0.80,<1'
+      - uses: actions/download-artifact@v4
+        with:
+          name: san-gil-osm-review
+          run-id: 48485103229
+          github-token: ${{ github.token }}
+          path: osm-review
+      - name: Generate provisional GTFS for editor
+        run: |
+          python -m py_compile scripts/generate_gtfs.py
+          python scripts/generate_gtfs.py
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: '21'
+      - name: Download pinned MobilityData validator
+        run: |
+          curl -fsSL https://github.com/MobilityData/gtfs-validator/releases/download/v9.0.1/gtfs-validator-9.0.1-cli.jar -o validator.jar
+          echo '59616efa88ea0abe83feb00bc961f925e7ac6ea5629bf5e0ca8a1cc6cc4e2ccb  validator.jar' | sha256sum -c -
+      - name: Validate editor draft
+        run: java -jar validator.jar -i build/gtfs-san-gil-editor-draft.zip -o build/validation
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: san-gil-editor-gtfs
+          path: |
+            build/gtfs-san-gil-editor-draft.zip
+            build/build-summary.json
+            build/pattern-review.csv
+            build/colombian-holidays.csv
+            build/validation/
+          retention-days: 7
+          if-no-files-found: warn
