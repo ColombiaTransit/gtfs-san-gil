@@ -7,6 +7,8 @@ on:
       - '.github/workflows/build-editor-gtfs.yml'
       - 'scripts/generate_gtfs.py'
       - 'data/**'
+      - 'research/proposed-service-expansion.json'
+      - 'scripts/check_editor_expansion.py'
 permissions:
   contents: read
   actions: read
@@ -26,10 +28,30 @@ jobs:
           run-id: 48485103229
           github-token: ${{ github.token }}
           path: osm-review
+      - uses: actions/download-artifact@v4
+        with:
+          name: cootrafonce-refined-review
+          run-id: 48500914016
+          github-token: ${{ github.token }}
+          path: cootrafonce-refined-review
+      - uses: actions/download-artifact@v4
+        with:
+          name: cootraguanenta-circuit-review
+          run-id: 48502122223
+          github-token: ${{ github.token }}
+          path: cootraguanenta-review
+      - uses: actions/download-artifact@v4
+        with:
+          name: san-gil-editor-gtfs
+          run-id: 48487358796
+          github-token: ${{ github.token }}
+          path: baseline-editor
       - name: Generate provisional GTFS for editor
         run: |
           python -m py_compile scripts/generate_gtfs.py
           python scripts/generate_gtfs.py
+      - name: Check unchanged Cotrasangil rows and approved expansion
+        run: python scripts/check_editor_expansion.py
       - uses: actions/setup-java@v5
         with:
           distribution: temurin
@@ -48,6 +70,7 @@ jobs:
             build/gtfs-san-gil-editor-draft.zip
             build/build-summary.json
             build/pattern-review.csv
+            build/expansion-check.json
             build/colombian-holidays.csv
             build/validation/
           retention-days: 7
