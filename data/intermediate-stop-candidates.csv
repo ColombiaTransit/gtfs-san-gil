@@ -1,0 +1,6 @@
+app_id,osm_id,name,lat,lon,source_along_m,distance_m,side_hint,decision
+2,node/4426210354,Hoja de Tabaco,6.551628,-73.1323826,10288.76,16.34,left,hold
+3,node/4426210354,Hoja de Tabaco,6.551628,-73.1323826,9063.92,8.06,right,editor_candidate
+4,node/4426210354,Hoja de Tabaco,6.551628,-73.1323826,11604.48,16.75,left,hold
+5,node/4426210354,Hoja de Tabaco,6.551628,-73.1323826,3527.87,15.44,right,editor_candidate
+5,node/4426210354,Hoja de Tabaco,6.551628,-73.1323826,8660.77,17.84,left,hold
