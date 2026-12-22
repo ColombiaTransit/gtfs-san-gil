@@ -1,0 +1,370 @@
+route_id,stop_sequence,stop_id,shape_dist_traveled,run_seconds,headsign
+la-libertad,1,e-barrio-la-libertad-1,0.0,0,Hospital
+la-libertad,2,e-carrera-12a-con-calle-31a-1,213.0,43,Hospital
+la-libertad,3,e-carrera-13-con-calle-29-1,490.0,98,Hospital
+la-libertad,4,e-carrera-14a-con-calle-30-1,758.0,152,Hospital
+la-libertad,5,e-calle-32-con-calle-31b-1,1024.3,205,Hospital
+la-libertad,6,e-carrera-12d-con-calle-32a-2,1412.9,283,Hospital
+la-libertad,7,e-avenida-santander-cerca-de-carrera-17-1,1789.0,358,Hospital
+la-libertad,8,e-avenida-santander-con-calle-27-1,2111.4,422,Hospital
+la-libertad,9,e-avenida-santander-con-calle-24-1,2364.1,473,Hospital
+la-libertad,10,e-avenida-santander-con-calle-20-1,2757.3,551,Hospital
+la-libertad,11,e-avenida-santander-con-calle-18-1,3125.3,625,Hospital
+la-libertad,12,e-avenida-santander-con-calle-15-1,3351.5,670,Hospital
+la-libertad,13,e-carrera-11-con-calle-14-1,3569.6,714,Hospital
+la-libertad,14,e-carrera-11-con-calle-12-1,3773.9,755,Hospital
+la-libertad,15,e-carrera-10-con-calle-12-1,4055.9,811,Hospital
+la-libertad,16,e-carrera-10-con-calle-16-1,4406.0,881,Hospital
+la-libertad,17,e-carrera-10-con-calle-19-1,4692.4,938,Hospital
+la-libertad,18,e-carrera-10-con-calle-22-1,4968.0,994,Hospital
+la-libertad,19,e-carrera-7-con-calle-21-1,5255.7,1051,Hospital
+la-libertad,20,e-calle-22a-con-carrera-4-1,5559.3,1112,Hospital
+la-libertad,21,e-carrera-3a-con-calle-20b-1,5853.8,1171,Hospital
+la-libertad,22,e-calle-20-con-carrera-4-1,6147.8,1230,Hospital
+la-libertad,23,e-carrera-5-con-calle-17a-1,6427.7,1286,Hospital
+la-libertad,24,e-carrera-6-con-calle-15-1,6724.0,1345,Hospital
+la-libertad,25,e-calle-13-con-carrera-5-1,7011.8,1402,Hospital
+la-libertad,26,e-carrera-5-con-calle-10-1,7293.4,1459,Barrio La Libertad
+la-libertad,27,e-carrera-5-con-calle-8-1,7577.9,1516,Barrio La Libertad
+la-libertad,28,e-carrera-5-con-calle-5-1,7824.4,1565,Barrio La Libertad
+la-libertad,29,e-carrera-5-con-calle-2b-1,8091.6,1618,Barrio La Libertad
+la-libertad,30,e-avenida-ragonessi-con-carrera-7-1,8353.3,1671,Barrio La Libertad
+la-libertad,31,e-avenida-ragonessi-con-calle-3c-1,8663.7,1733,Barrio La Libertad
+la-libertad,32,e-avenida-ragonessi-con-carrera-10-1,8941.3,1788,Barrio La Libertad
+la-libertad,33,e-carrera-10-con-calle-8-1,9202.7,1841,Barrio La Libertad
+la-libertad,34,e-carrera-10-con-calle-10-1,9426.4,1885,Barrio La Libertad
+la-libertad,35,e-carrera-10-con-calle-12-1,9649.1,1930,Barrio La Libertad
+la-libertad,36,e-calle-13-con-carrera-11-1,9840.1,1968,Barrio La Libertad
+la-libertad,37,e-carrera-11-con-calle-11-1,10042.3,2008,Barrio La Libertad
+la-libertad,38,e-avenida-ragonessi-con-avenida-santander-1,10239.3,2048,Barrio La Libertad
+la-libertad,39,e-avenida-santander-con-calle-12-1,10506.2,2101,Barrio La Libertad
+la-libertad,40,e-avenida-santander-con-calle-14-1,10703.8,2141,Barrio La Libertad
+la-libertad,41,e-avenida-santander-con-calle-18-2,11019.7,2204,Barrio La Libertad
+la-libertad,42,e-avenida-santander-con-transversal-21-1,11232.6,2246,Barrio La Libertad
+la-libertad,43,e-avenida-santander-con-calle-22-1,11603.6,2321,Barrio La Libertad
+la-libertad,44,e-avenida-santander-con-calle-25-1,11828.6,2366,Barrio La Libertad
+la-libertad,45,e-terminal-de-transportes-1,12035.9,2407,Barrio La Libertad
+la-libertad,46,e-avenida-santander-con-calle-32-1,12311.1,2462,Barrio La Libertad
+la-libertad,47,e-carrera-12d-con-calle-32a-1,12592.7,2518,Barrio La Libertad
+la-libertad,48,e-carrera-12d-con-calle-32a-2,12877.3,2575,Barrio La Libertad
+la-libertad,49,e-carrera-14a-con-calle-30a-1,13205.5,2641,Barrio La Libertad
+la-libertad,50,e-calle-29-con-carrera-13-1,13515.6,2703,Barrio La Libertad
+la-libertad,51,e-carrera-13-con-calle-31a-1,13792.7,2758,Barrio La Libertad
+la-libertad,52,e-barrio-la-libertad-1,14029.7,2806,Barrio La Libertad
+mateguadua,1,e-mateguadua-1,0.0,0,Hospital
+mateguadua,2,e-via-a-charala-cerca-de-calle-17-1,507.2,75,Hospital
+mateguadua,3,e-via-a-charala-cerca-de-calle-17-2,1014.5,150,Hospital
+mateguadua,4,e-via-a-charala-cerca-de-carrera-12-1,1521.7,225,Hospital
+mateguadua,5,e-carrera-12-con-calle-7-1,2067.6,321,Hospital
+mateguadua,6,e-carrera-12-cerca-de-calle-6b-1,2339.8,382,Hospital
+mateguadua,7,e-carrera-12-con-via-a-provivienda-1,2720.6,466,Hospital
+mateguadua,8,e-carrera-12-cerca-de-via-a-provivienda-1,2989.8,526,Hospital
+mateguadua,9,e-carrera-12-con-calle-9-1,3329.0,601,Hospital
+mateguadua,10,e-avenida-ragonessi-con-calle-9-1,3599.5,661,Hospital
+mateguadua,11,e-carrera-10-con-calle-11-1,3899.7,727,Hospital
+mateguadua,12,e-carrera-9-con-calle-10-1,4107.1,773,Hospital
+mateguadua,13,e-carrera-8-con-calle-11-1,4308.7,818,Hospital
+mateguadua,14,e-carrera-7-con-calle-8a-1,4691.7,903,Hospital
+mateguadua,15,e-carrera-5-con-calle-8a-1,4946.8,959,Hospital
+mateguadua,16,e-carrera-5-con-calle-10-2,5172.9,1010,Hospital
+mateguadua,17,e-carrera-5-con-calle-13-1,5454.6,1072,Mateguadua
+mateguadua,18,e-carrera-6-con-calle-15-2,5742.3,1136,Mateguadua
+mateguadua,19,e-carrera-7-con-calle-17-1,5988.2,1190,Mateguadua
+mateguadua,20,e-carrera-7-con-calle-20-1,6273.9,1253,Mateguadua
+mateguadua,21,e-calle-20-con-carrera-3a-1,6577.6,1321,Mateguadua
+mateguadua,22,e-calle-21a-con-carrera-4-1,6832.5,1377,Mateguadua
+mateguadua,23,e-calle-22-con-carrera-6c-1,7137.6,1445,Mateguadua
+mateguadua,24,e-cerca-de-via-a-barichara-1,7351.5,1492,Mateguadua
+mateguadua,25,e-calle-22-con-carrera-10-1,7563.2,1539,Mateguadua
+mateguadua,26,e-calle-20d-con-carrera-9-1,7919.3,1618,Mateguadua
+mateguadua,27,e-carrera-9-con-calle-19-1,8118.0,1662,Mateguadua
+mateguadua,28,e-carrera-9-con-calle-16-1,8402.5,1725,Mateguadua
+mateguadua,29,e-carrera-9-con-calle-13-1,8654.6,1781,Mateguadua
+mateguadua,30,e-carrera-11-con-calle-12-1,8941.9,1845,Mateguadua
+mateguadua,31,e-avenida-ragonessi-con-avenida-santander-1,9236.0,1910,Mateguadua
+mateguadua,32,e-carrera-12-cerca-de-calle-9-2,9493.4,1967,Mateguadua
+mateguadua,33,e-carrera-12-cerca-de-via-a-provivienda-2,9751.1,2024,Mateguadua
+mateguadua,34,e-carrera-12-cerca-de-via-a-provivienda-3,9979.9,2075,Mateguadua
+mateguadua,35,e-carrera-12-cerca-de-calle-4-1,10208.7,2125,Mateguadua
+mateguadua,36,e-carrera-12-con-calle-6a-1,10443.1,2177,Mateguadua
+mateguadua,37,e-carrera-12-con-calle-1a-sur-1,10723.2,2239,Mateguadua
+mateguadua,38,e-via-a-charala-cerca-de-calle-8-sur-1,11002.9,2288,Mateguadua
+mateguadua,39,e-via-a-charala-1,11562.3,2371,Mateguadua
+mateguadua,40,e-via-a-charala-cerca-de-calle-17-3,12121.6,2454,Mateguadua
+mateguadua,41,e-mateguadua-1,12681.0,2536,Mateguadua
+tierrero,1,e-meson-del-cuchicute-1,0.0,0,Almendros
+tierrero,2,e-avenida-santander-con-calle-35-1,490.8,70,Almendros
+tierrero,3,e-avenida-santander-con-calle-33-1,686.2,110,Almendros
+tierrero,4,e-avenida-santander-cerca-de-calle-30-1,953.8,165,Almendros
+tierrero,5,e-avenida-santander-con-calle-26-1,1199.7,215,Almendros
+tierrero,6,e-calle-24-con-carrera-15a-1,1465.4,269,Almendros
+tierrero,7,e-calle-25-con-carrera-13a-1,1757.4,329,Almendros
+tierrero,8,e-transversal-12-con-calle-23-1,2008.8,380,Almendros
+tierrero,9,e-transversal-21-con-carrera-15-1,2267.7,433,Almendros
+tierrero,10,e-transversal-21-con-avenida-santander-1,2559.8,492,Almendros
+tierrero,11,e-avenida-santander-con-calle-18-1,2772.7,536,Almendros
+tierrero,12,e-avenida-santander-con-calle-15-1,2999.0,582,Almendros
+tierrero,13,e-carrera-11-con-calle-14-1,3217.1,626,Almendros
+tierrero,14,e-carrera-11-con-calle-12-1,3421.3,668,Almendros
+tierrero,15,e-calle-11-con-carrera-9-1,3704.6,726,Almendros
+tierrero,16,e-carrera-9-con-calle-9-1,3945.4,775,Almendros
+tierrero,17,e-carrera-9-con-calle-6-1,4271.8,841,Almendros
+tierrero,18,e-avenida-ragonessi-con-calle-3c-2,4503.6,889,Almendros
+tierrero,19,e-avenida-ragonessi-con-carrera-7-2,4813.9,952,Almendros
+tierrero,20,e-carrera-5-con-calle-2b-2,5075.6,1005,Almendros
+tierrero,21,e-carrera-5-con-calle-5-2,5342.8,1060,Almendros
+tierrero,22,e-carrera-5-con-calle-8-2,5589.4,1110,Almendros
+tierrero,23,e-carrera-5-con-calle-10-2,5873.9,1168,Almendros
+tierrero,24,e-calle-11-con-carrera-3-1,6100.4,1214,Almendros
+tierrero,25,e-carrera-3-con-calle-14-1,6385.6,1272,Almendros
+tierrero,26,e-via-al-aeropuerto-cerca-de-carrera-2-1,6679.8,1332,Almendros
+tierrero,27,e-via-al-aeropuerto-con-calle-8-1,7042.7,1407,Almendros
+tierrero,28,e-cerca-de-via-al-aeropuerto-1,7312.6,1462,Mesón del Cuchicute
+tierrero,29,e-via-al-aeropuerto-con-calle-10-1,7626.9,1526,Mesón del Cuchicute
+tierrero,30,e-via-al-aeropuerto-cerca-de-carrera-3-1,7895.2,1580,Mesón del Cuchicute
+tierrero,31,e-calle-14-con-carrera-3-1,8121.6,1627,Mesón del Cuchicute
+tierrero,32,e-carrera-3-con-calle-11-1,8406.9,1685,Mesón del Cuchicute
+tierrero,33,e-carrera-5-con-calle-12-1,8684.7,1741,Mesón del Cuchicute
+tierrero,34,e-carrera-6-con-calle-14-1,8969.1,1799,Mesón del Cuchicute
+tierrero,35,e-calle-16-con-carrera-7-1,9228.7,1852,Mesón del Cuchicute
+tierrero,36,e-carrera-7-con-calle-19-1,9514.1,1911,Mesón del Cuchicute
+tierrero,37,e-carrera-6b-con-calle-20c-1,9769.2,1963,Mesón del Cuchicute
+tierrero,38,e-cerca-de-via-a-barichara-1,10037.8,2017,Mesón del Cuchicute
+tierrero,39,e-calle-22-con-carrera-10-1,10249.4,2061,Mesón del Cuchicute
+tierrero,40,e-carrera-11-con-calle-20-1,10508.8,2113,Mesón del Cuchicute
+tierrero,41,e-carrera-11-con-calle-17-1,10798.2,2172,Mesón del Cuchicute
+tierrero,42,e-carrera-11-con-calle-14-1,11040.5,2222,Mesón del Cuchicute
+tierrero,43,e-carrera-11-con-calle-12-1,11244.8,2264,Mesón del Cuchicute
+tierrero,44,e-avenida-ragonessi-con-avenida-santander-1,11538.8,2324,Mesón del Cuchicute
+tierrero,45,e-avenida-santander-con-calle-12-1,11805.6,2378,Mesón del Cuchicute
+tierrero,46,e-avenida-santander-con-calle-14-1,12003.3,2418,Mesón del Cuchicute
+tierrero,47,e-avenida-santander-con-calle-18-2,12319.2,2483,Mesón del Cuchicute
+tierrero,48,e-avenida-santander-con-transversal-21-1,12532.1,2526,Mesón del Cuchicute
+tierrero,49,e-transversal-21-con-carrera-15-2,12824.2,2586,Mesón del Cuchicute
+tierrero,50,e-transversal-21-con-calle-23-1,13083.1,2639,Mesón del Cuchicute
+tierrero,51,e-calle-25-con-carrera-13a-2,13334.5,2690,Mesón del Cuchicute
+tierrero,52,e-calle-24-con-carrera-15-1,13580.0,2740,Mesón del Cuchicute
+tierrero,53,e-avenida-santander-con-calle-25-1,13796.9,2784,Mesón del Cuchicute
+tierrero,54,e-terminal-de-transportes-1,14004.3,2826,Mesón del Cuchicute
+tierrero,55,e-avenida-santander-con-calle-32-1,14279.4,2883,Mesón del Cuchicute
+tierrero,56,e-avenida-santander-con-calle-34-1,14515.3,2931,Mesón del Cuchicute
+tierrero,57,e-via-a-socorro-cerca-de-carrera-1-1,14827.9,2986,Mesón del Cuchicute
+tierrero,58,e-meson-del-cuchicute-1,15140.6,3028,Mesón del Cuchicute
+villa-olimpica,1,e-el-jovito-1,0.0,0,Hospital
+villa-olimpica,2,e-carrera-18-con-calle-23-1,296.8,59,Hospital
+villa-olimpica,3,e-carrera-19-con-calle-20-1,552.0,110,Hospital
+villa-olimpica,4,e-carrera-19-con-calle-16-1,825.7,165,Hospital
+villa-olimpica,5,e-carrera-21-con-calle-13b-1,1104.0,221,Hospital
+villa-olimpica,6,e-carrera-21-con-calle-11a-1,1359.9,272,Hospital
+villa-olimpica,7,e-carrera-17-con-calle-12-1,1647.7,330,Hospital
+villa-olimpica,8,e-carrera-17-con-calle-14-1,1909.9,382,Hospital
+villa-olimpica,9,e-carrera-17-con-calle-18-1,2173.8,435,Hospital
+villa-olimpica,10,e-carrera-13-con-carrera-15-1,2438.0,488,Hospital
+villa-olimpica,11,e-carrera-14-con-calle-17-1,2742.8,549,Hospital
+villa-olimpica,12,e-carrera-13-con-calle-14-1,3024.4,605,Hospital
+villa-olimpica,13,e-calle-12-con-avenida-santander-1,3276.0,655,Hospital
+villa-olimpica,14,osm-4426210354,3532.4,707,Hospital
+villa-olimpica,15,e-avenida-ragonessi-con-calle-9-1,3723.3,745,Hospital
+villa-olimpica,16,e-carrera-10-con-calle-11-1,4023.5,805,Hospital
+villa-olimpica,17,e-carrera-10-con-calle-13-1,4228.3,846,Hospital
+villa-olimpica,18,e-carrera-10-con-calle-16-1,4480.1,896,Hospital
+villa-olimpica,19,e-carrera-10-con-calle-19-1,4766.5,953,Hospital
+villa-olimpica,20,e-calle-20d-con-carrera-9-1,5048.7,1010,Hospital
+villa-olimpica,21,e-carrera-9-con-calle-19-1,5247.4,1050,Hospital
+villa-olimpica,22,e-carrera-7-con-calle-17-2,5621.0,1124,Hospital
+villa-olimpica,23,e-calle-15-con-carrera-6-1,5866.4,1173,Hospital
+villa-olimpica,24,e-calle-13-con-carrera-5-1,6154.1,1231,Hospital
+villa-olimpica,25,e-carrera-5-con-calle-10-1,6435.7,1287,El Jovito
+villa-olimpica,26,e-carrera-5-con-calle-8-1,6720.2,1344,El Jovito
+villa-olimpica,27,e-calle-6-con-carrera-7-1,7034.3,1407,El Jovito
+villa-olimpica,28,e-carrera-7-con-calle-8-2,7255.3,1451,El Jovito
+villa-olimpica,29,e-carrera-8-con-calle-10-1,7601.7,1521,El Jovito
+villa-olimpica,30,e-calle-10-con-carrera-10-1,7815.1,1563,El Jovito
+villa-olimpica,31,e-carrera-10-con-calle-12-1,8037.4,1608,El Jovito
+villa-olimpica,32,e-calle-13-con-carrera-11-1,8228.4,1646,El Jovito
+villa-olimpica,33,e-carrera-11-con-calle-11-1,8430.6,1686,El Jovito
+villa-olimpica,34,e-avenida-ragonessi-con-avenida-santander-1,8627.6,1726,El Jovito
+villa-olimpica,35,e-avenida-santander-con-calle-12-1,8894.5,1779,El Jovito
+villa-olimpica,36,e-carrera-13-con-calle-15-1,9236.9,1848,El Jovito
+villa-olimpica,37,e-carrera-14-con-calle-18-1,9506.0,1902,El Jovito
+villa-olimpica,38,e-carrera-13-con-calle-20-1,9773.4,1955,El Jovito
+villa-olimpica,39,e-carrera-16-con-calle-16-1,10061.3,2013,El Jovito
+villa-olimpica,40,e-carrera-17-con-calle-14-2,10270.1,2054,El Jovito
+villa-olimpica,41,e-carrera-17-con-calle-12-2,10519.4,2104,El Jovito
+villa-olimpica,42,e-carrera-21-con-calle-11a-2,10807.2,2162,El Jovito
+villa-olimpica,43,e-carrera-21-con-calle-14-1,11103.8,2221,El Jovito
+villa-olimpica,44,e-carrera-19-con-calle-17-1,11411.1,2283,El Jovito
+villa-olimpica,45,e-carrera-19-con-calle-21-1,11653.6,2331,El Jovito
+villa-olimpica,46,e-carrera-18-con-calle-23-2,11883.7,2377,El Jovito
+villa-olimpica,47,e-el-jovito-1,12212.0,2442,El Jovito
+paloblanca,1,e-paloblanca-1,0.0,0,Centro
+paloblanca,2,e-via-a-bucaramanga-cerca-de-via-a-curiti-1,495.5,58,Centro
+paloblanca,3,e-via-a-bucaramanga-con-via-a-curiti-1,923.2,111,Centro
+paloblanca,4,e-via-a-bucaramanga-cerca-de-transversal-4-1,1420.2,169,Centro
+paloblanca,5,e-transversal-4-con-calle-1a-1,1900.9,237,Centro
+paloblanca,6,e-transversal-4-con-calle-3b-1,2162.2,283,Centro
+paloblanca,7,e-calle-5-con-carrera-6-1,2395.1,324,Centro
+paloblanca,8,e-carrera-7-con-calle-3a-1,2635.3,366,Centro
+paloblanca,9,e-avenida-ragonessi-cerca-de-carrera-7-1,2904.6,413,Centro
+paloblanca,10,e-avenida-ragonessi-con-calle-3c-1,3095.1,447,Centro
+paloblanca,11,e-avenida-ragonessi-con-carrera-10-1,3372.8,495,Centro
+paloblanca,12,e-carrera-10-con-calle-8-1,3634.2,541,Centro
+paloblanca,13,e-carrera-10-con-calle-10-1,3857.8,580,Centro
+paloblanca,14,e-calle-11-con-carrera-9-1,4081.8,620,Centro
+paloblanca,15,e-calle-10-con-carrera-10-1,4285.6,656,Centro
+paloblanca,16,e-avenida-santander-cerca-de-calle-10a-1,4554.5,703,Centro
+paloblanca,17,e-avenida-santander-con-calle-14-1,4898.8,763,Centro
+paloblanca,18,e-avenida-santander-con-calle-18-2,5214.7,819,Centro
+paloblanca,19,e-carrera-14-con-carrera-12a-1,5443.1,859,Centro
+paloblanca,20,e-calle-20-con-transversal-21-1,5695.6,903,Centro
+paloblanca,21,e-transversal-21-con-calle-23a-1,5956.9,949,Centro
+paloblanca,22,e-carrera-13a-con-calle-14-1,6202.0,992,Centro
+paloblanca,23,e-calle-24-con-carrera-15-1,6409.1,1029,Centro
+paloblanca,24,e-avenida-santander-con-calle-25-1,6710.4,1082,Centro
+paloblanca,25,e-terminal-de-transportes-1,6985.2,1130,Centro
+paloblanca,26,e-avenida-santander-con-calle-32-1,7260.3,1178,Centro
+paloblanca,27,e-avenida-santander-con-calle-27-1,7583.0,1235,Paloblanca
+paloblanca,28,e-avenida-santander-con-calle-24-1,7835.8,1279,Paloblanca
+paloblanca,29,e-avenida-santander-con-calle-20-1,8229.0,1348,Paloblanca
+paloblanca,30,e-avenida-santander-con-calle-18-1,8596.9,1413,Paloblanca
+paloblanca,31,e-avenida-santander-con-calle-15-1,8823.2,1453,Paloblanca
+paloblanca,32,e-calle-15-con-carrera-11-1,9114.1,1504,Paloblanca
+paloblanca,33,e-carrera-9-con-calle-14-1,9393.3,1553,Paloblanca
+paloblanca,34,e-carrera-9-con-calle-11-1,9685.4,1604,Paloblanca
+paloblanca,35,e-carrera-9-con-calle-9-1,9926.2,1646,Paloblanca
+paloblanca,36,e-carrera-7-con-calle-8a-1,10215.7,1697,Paloblanca
+paloblanca,37,e-calle-7-con-carrera-5-1,10529.3,1752,Paloblanca
+paloblanca,38,e-carrera-3-con-calle-7-1,10795.7,1799,Paloblanca
+paloblanca,39,e-carrera-5-con-calle-8a-1,11031.6,1841,Paloblanca
+paloblanca,40,e-carrera-5a-con-calle-10-1,11296.6,1887,Paloblanca
+paloblanca,41,e-carrera-6-con-calle-12-1,11530.3,1928,Paloblanca
+paloblanca,42,e-carrera-6-con-calle-15-2,11819.7,1979,Paloblanca
+paloblanca,43,e-carrera-6-con-calle-18-1,12070.3,2023,Paloblanca
+paloblanca,44,e-carrera-7-con-calle-20-1,12333.2,2069,Paloblanca
+paloblanca,45,e-via-a-barichara-con-calle-22b-1,12626.3,2121,Paloblanca
+paloblanca,46,e-via-a-barichara-con-calle-29-1,12917.8,2172,Paloblanca
+paloblanca,47,e-via-a-barichara-cerca-de-calle-7a-1,13185.8,2219,Paloblanca
+paloblanca,48,e-calle-7a-con-calle-27-1,13466.9,2268,Paloblanca
+paloblanca,49,e-carrera-8-con-calle-27a-1,13709.6,2311,Paloblanca
+paloblanca,50,e-carrera-8-con-calle-28a-1,13968.2,2357,Paloblanca
+paloblanca,51,e-calle-27-con-carrera-7b-1,14233.1,2403,Paloblanca
+paloblanca,52,e-via-a-barichara-cerca-de-calle-7a-2,14502.0,2450,Paloblanca
+paloblanca,53,e-via-a-barichara-con-calle-29-2,14801.0,2503,Paloblanca
+paloblanca,54,e-via-a-barichara-con-calle-22b-2,15091.7,2554,Paloblanca
+paloblanca,55,e-calle-20d-con-carrera-8-1,15360.1,2601,Paloblanca
+paloblanca,56,e-carrera-9-con-calle-19-1,15644.4,2651,Paloblanca
+paloblanca,57,e-carrera-9-con-calle-16-1,15928.8,2701,Paloblanca
+paloblanca,58,e-carrera-9-con-calle-13-1,16181.0,2745,Paloblanca
+paloblanca,59,e-carrera-9-con-calle-11-1,16385.7,2781,Paloblanca
+paloblanca,60,e-calle-10-con-carrera-10-1,16589.5,2817,Paloblanca
+paloblanca,61,e-calle-11-con-carrera-9-1,16813.5,2856,Paloblanca
+paloblanca,62,e-calle-10-con-carrera-10-1,17017.3,2892,Paloblanca
+paloblanca,63,e-avenida-ragonessi-con-calle-9-1,17238.2,2931,Paloblanca
+paloblanca,64,e-avenida-ragonessi-con-calle-6-1,17531.9,2983,Paloblanca
+paloblanca,65,e-avenida-ragonessi-con-calle-4-2,17846.1,3038,Paloblanca
+paloblanca,66,e-avenida-ragonessi-con-carrera-7-2,18200.9,3100,Paloblanca
+paloblanca,67,e-carrera-5-con-calle-3b-1,18482.6,3150,Paloblanca
+paloblanca,68,e-carrera-5-con-calle-6-a-1,18751.1,3197,Paloblanca
+paloblanca,69,e-carrera-5-con-calle-8a-1,18954.6,3232,Paloblanca
+paloblanca,70,e-carrera-5-con-calle-10-2,19180.7,3272,Paloblanca
+paloblanca,71,e-calle-11-con-carrera-3-1,19406.8,3312,Paloblanca
+paloblanca,72,e-carrera-3-con-calle-9a-1,19610.7,3348,Paloblanca
+paloblanca,73,e-carrera-3-con-calle-7-2,19838.5,3388,Paloblanca
+paloblanca,74,e-transversal-4-con-calle-3b-2,20104.5,3434,Paloblanca
+paloblanca,75,e-transversal-4-con-calle-1a-2,20365.8,3480,Paloblanca
+paloblanca,76,e-transversal-4-con-avenida-ragonessi-1,20572.2,3517,Paloblanca
+paloblanca,77,e-via-a-bucaramanga-con-via-a-mogotes-1,21184.5,3589,Paloblanca
+paloblanca,78,e-via-a-bucaramanga-cerca-de-via-a-mogotes-1,21740.9,3655,Paloblanca
+paloblanca,79,e-paloblanca-1,22297.4,3720,Paloblanca
+galan,1,e-jose-antonio-galan-1,0.0,0,Centro - Hospital
+galan,2,e-carrera-27-con-calle-2-sur-1,264.8,94,Centro - Hospital
+galan,3,e-via-a-provivienda-con-carrera-24-1,498.9,163,Centro - Hospital
+galan,4,e-via-a-provivienda-cerca-de-calle-7-1,998.9,282,Centro - Hospital
+galan,5,e-via-a-provivienda-cerca-de-carrera-12-1,1498.9,400,Centro - Hospital
+galan,6,e-via-a-provivienda-con-carrera-12-1,1865.2,487,Centro - Hospital
+galan,7,e-carrera-12-cerca-de-via-a-provivienda-1,2134.4,581,Centro - Hospital
+galan,8,e-carrera-12-con-calle-9-1,2473.5,701,Centro - Hospital
+galan,9,e-avenida-ragonessi-con-calle-9-1,2744.0,797,Centro - Hospital
+galan,10,e-carrera-10-con-calle-11-1,3044.2,904,Centro - Hospital
+galan,11,e-carrera-10-con-calle-13-1,3248.9,976,Centro - Hospital
+galan,12,e-calle-15-con-carrera-8-1,3623.8,1110,Centro - Hospital
+galan,13,e-carrera-8-con-calle-18-1,3876.9,1199,Centro - Hospital
+galan,14,e-calle-20-con-carrera-9-1,4158.8,1300,Centro - Hospital
+galan,15,e-carrera-10-con-calle-22-1,4440.1,1400,Centro - Hospital
+galan,16,e-via-a-barichara-con-calle-22b-1,4745.4,1508,Centro - Hospital
+galan,17,e-via-a-barichara-con-calle-29-1,5036.9,1612,Centro - Hospital
+galan,18,e-via-a-barichara-cerca-de-calle-7a-1,5304.9,1707,Centro - Hospital
+galan,19,e-calle-26-con-carrera-7b-1,5588.2,1807,Centro - Hospital
+galan,20,e-carrera-8-con-calle-27a-1,5845.1,1899,Centro - Hospital
+galan,21,e-carrera-8-con-calle-28a-1,6101.3,1990,Centro - Hospital
+galan,22,e-calle-27-con-carrera-7b-1,6366.2,2084,Centro - Hospital
+galan,23,e-via-a-barichara-cerca-de-calle-7a-2,6635.0,2179,Centro - Hospital
+galan,24,e-via-a-barichara-con-calle-29-2,6934.1,2285,Centro - Hospital
+galan,25,e-via-a-barichara-con-calle-22b-2,7224.8,2389,Centro - Hospital
+galan,26,e-carrera-7-con-calle-20a-1,7506.7,2489,Centro - Hospital
+galan,27,e-calle-18-con-carrera-6-1,7816.2,2599,Centro - Hospital
+galan,28,e-carrera-6-con-calle-15-1,8066.9,2688,Centro - Hospital
+galan,29,e-carrera-6-con-calle-12-2,8356.2,2791,Centro - Hospital
+galan,30,e-carrera-5-con-calle-10-1,8638.8,2891,José Antonio Galán
+galan,31,e-carrera-5-con-calle-8-1,8923.3,2992,José Antonio Galán
+galan,32,e-carrera-5-con-calle-5-1,9169.9,3080,José Antonio Galán
+galan,33,e-carrera-7-con-calle-7-1,9459.4,3182,José Antonio Galán
+galan,34,e-calle-8a-con-carrera-8-1,9747.9,3285,José Antonio Galán
+galan,35,e-carrera-8-con-calle-10-1,9940.1,3353,José Antonio Galán
+galan,36,e-calle-13-con-carrera-9-1,10340.8,3495,José Antonio Galán
+galan,37,e-carrera-11-con-calle-12-1,10628.0,3597,José Antonio Galán
+galan,38,e-avenida-ragonessi-con-avenida-santander-1,10922.1,3702,José Antonio Galán
+galan,39,e-carrera-12-cerca-de-calle-9-2,11179.8,3793,José Antonio Galán
+galan,40,e-carrera-12-cerca-de-via-a-provivienda-2,11437.5,3885,José Antonio Galán
+galan,41,e-via-a-provivienda-cerca-de-carrera-12-2,11695.2,3969,José Antonio Galán
+galan,42,e-via-a-provivienda-cerca-de-calle-7-2,12146.2,4076,José Antonio Galán
+galan,43,e-via-a-provivienda-cerca-de-calle-7-3,12597.2,4182,José Antonio Galán
+galan,44,e-via-a-provivienda-con-carrera-24-2,12986.9,4275,José Antonio Galán
+galan,45,e-jose-antonio-galan-1,13499.1,4440,José Antonio Galán
+san-martin,1,e-terminal-de-transportes-1,0.0,0,Almendros
+san-martin,2,e-carrera-16-con-calle-25-1,344.9,81,Almendros
+san-martin,3,e-avenida-santander-con-calle-24-1,577.4,135,Almendros
+san-martin,4,e-avenida-santander-con-calle-20-1,970.6,228,Almendros
+san-martin,5,e-avenida-santander-con-calle-18-1,1338.5,314,Almendros
+san-martin,6,e-avenida-santander-con-calle-15-1,1564.7,367,Almendros
+san-martin,7,e-avenida-santander-con-calle-12-2,1852.0,435,Almendros
+san-martin,8,osm-4426210354,2108.5,495,Almendros
+san-martin,9,e-avenida-ragonessi-con-calle-9-1,2299.3,540,Almendros
+san-martin,10,e-carrera-10-con-calle-11-1,2599.6,610,Almendros
+san-martin,11,e-carrera-10-con-calle-13-1,2804.3,658,Almendros
+san-martin,12,e-carrera-9-con-calle-14-1,3195.7,750,Almendros
+san-martin,13,e-carrera-9-con-calle-11-1,3487.8,818,Almendros
+san-martin,14,e-carrera-9-con-calle-9-1,3728.7,875,Almendros
+san-martin,15,e-carrera-9-con-calle-6-1,4055.0,951,Almendros
+san-martin,16,e-carrera-8-con-calle-4-1,4294.7,1008,Almendros
+san-martin,17,e-calle-5-con-carrera-6-2,4544.6,1066,Almendros
+san-martin,18,e-carrera-3-con-calle-7-1,4827.4,1133,Almendros
+san-martin,19,e-carrera-5-con-calle-8a-1,5063.4,1188,Almendros
+san-martin,20,e-carrera-5-con-calle-10-2,5289.5,1241,Almendros
+san-martin,21,e-calle-11-con-carrera-3-1,5515.6,1294,Almendros
+san-martin,22,e-carrera-3-con-calle-14-1,5800.8,1361,Almendros
+san-martin,23,e-via-al-aeropuerto-cerca-de-carrera-2-1,6095.0,1430,Terminal de Transportes
+san-martin,24,e-calle-14-con-carrera-3-1,6368.5,1494,Terminal de Transportes
+san-martin,25,e-calle-14-con-carrera-5-1,6654.1,1561,Terminal de Transportes
+san-martin,26,e-carrera-6-con-calle-14-1,6917.0,1623,Terminal de Transportes
+san-martin,27,e-carrera-6-con-calle-17-1,7178.0,1684,Terminal de Transportes
+san-martin,28,e-carrera-7-con-calle-19-1,7444.0,1747,Terminal de Transportes
+san-martin,29,e-carrera-7-con-calle-21-2,7715.1,1810,Terminal de Transportes
+san-martin,30,e-calle-22-con-carrera-10-1,8022.6,1882,Terminal de Transportes
+san-martin,31,e-carrera-11-con-calle-20-1,8281.9,1943,Terminal de Transportes
+san-martin,32,e-carrera-11-con-calle-17-1,8571.4,2011,Terminal de Transportes
+san-martin,33,e-carrera-11-con-calle-14-1,8813.7,2068,Terminal de Transportes
+san-martin,34,e-carrera-11-con-calle-12-1,9018.0,2116,Terminal de Transportes
+san-martin,35,e-avenida-ragonessi-con-avenida-santander-1,9312.0,2185,Terminal de Transportes
+san-martin,36,e-avenida-santander-con-calle-12-1,9578.8,2248,Terminal de Transportes
+san-martin,37,e-avenida-santander-con-calle-14-1,9776.6,2294,Terminal de Transportes
+san-martin,38,e-avenida-santander-con-calle-18-2,10092.4,2368,Terminal de Transportes
+san-martin,39,e-avenida-santander-con-transversal-21-1,10305.3,2418,Terminal de Transportes
+san-martin,40,e-transversal-21-con-carrera-15-2,10597.3,2487,Terminal de Transportes
+san-martin,41,e-transversal-21-con-calle-23-1,10856.2,2547,Terminal de Transportes
+san-martin,42,e-calle-25-con-carrera-14a-1,11142.6,2614,Terminal de Transportes
+san-martin,43,e-calle-24-con-carrera-16-1,11391.4,2673,Terminal de Transportes
+san-martin,44,e-terminal-de-transportes-1,11712.8,2748,Terminal de Transportes
+san-martin,45,e-avenida-santander-con-calle-32-1,11988.0,2813,Terminal de Transportes
+san-martin,46,e-avenida-santander-con-calle-27-1,12310.6,2889,Terminal de Transportes
+san-martin,47,e-terminal-de-transportes-1,12531.7,2940,Terminal de Transportes

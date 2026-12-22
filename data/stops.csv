@@ -1,0 +1,233 @@
+stop_id,stop_name,lat,lon
+e-avenida-ragonessi-cerca-de-carrera-7-1,"Avenida Ragonessi, cerca de Carrera 7",6.553533,-73.124224
+e-avenida-ragonessi-con-avenida-santander-1,Avenida Ragonessi con Avenida Santander,6.551993,-73.132214
+e-avenida-ragonessi-con-calle-3c-1,Avenida Ragonessi con Calle 3C,6.552410,-73.125413
+e-avenida-ragonessi-con-calle-3c-2,Avenida Ragonessi con Calle 3C,6.552302,-73.125614
+e-avenida-ragonessi-con-calle-4-2,Avenida Ragonessi con Calle 4,6.552191,-73.125982
+e-avenida-ragonessi-con-calle-6-1,Avenida Ragonessi con Calle 6,6.551235,-73.128573
+e-avenida-ragonessi-con-calle-9-1,Avenida Ragonessi con Calle 9,6.552235,-73.131013
+e-avenida-ragonessi-con-carrera-10-1,Avenida Ragonessi con Carrera 10,6.551371,-73.127669
+e-avenida-ragonessi-con-carrera-7-1,Avenida Ragonessi con Carrera 7,6.554427,-73.123609
+e-avenida-ragonessi-con-carrera-7-2,Avenida Ragonessi con Carrera 7,6.554210,-73.123682
+e-avenida-santander-cerca-de-calle-10a-1,"Avenida Santander, cerca de Calle 10A (Jumbo)",6.552182,-73.133023
+e-avenida-santander-cerca-de-calle-30-1,"Avenida Santander, cerca de Calle 30 (Terminal de Transportes)",6.554750,-73.148660
+e-avenida-santander-cerca-de-carrera-17-1,"Avenida Santander, cerca de Carrera 17",6.554500,-73.150050
+e-avenida-santander-con-calle-12-1,Avenida Santander con Calle 12,6.552681,-73.134256
+e-avenida-santander-con-calle-12-2,Avenida Santander con Calle 12 (Clínica Santa Cruz de la Loma),6.552696,-73.134483
+e-avenida-santander-con-calle-14-1,Avenida Santander con Calle 14,6.553625,-73.135751
+e-avenida-santander-con-calle-15-1,Avenida Santander con Calle 15,6.554158,-73.136631
+e-avenida-santander-con-calle-18-1,Avenida Santander con Calle 18,6.555020,-73.138454
+e-avenida-santander-con-calle-18-2,Avenida Santander con Calle 18,6.555030,-73.138226
+e-avenida-santander-con-calle-20-1,Avenida Santander con Calle 20,6.555145,-73.141735
+e-avenida-santander-con-calle-22-1,Avenida Santander con Calle 22,6.554921,-73.143454
+e-avenida-santander-con-calle-24-1,Avenida Santander con Calle 24,6.554453,-73.145214
+e-avenida-santander-con-calle-25-1,Avenida Santander con Calle 25 (Parque Santander),6.554511,-73.145433
+e-avenida-santander-con-calle-26-1,Avenida Santander con Calle 26 (Parque Santander),6.554424,-73.146497
+e-avenida-santander-con-calle-27-1,Avenida Santander con Calle 27,6.554451,-73.147489
+e-avenida-santander-con-calle-32-1,Avenida Santander con Calle 32,6.555214,-73.149555
+e-avenida-santander-con-calle-33-1,Avenida Santander con Calle 33,6.554314,-73.150771
+e-avenida-santander-con-calle-34-1,Avenida Santander con Calle 34,6.554308,-73.151326
+e-avenida-santander-con-calle-35-1,Avenida Santander con Calle 35 (San Gil Plaza),6.553449,-73.152101
+e-avenida-santander-con-transversal-21-1,Avenida Santander con Transversal 21,6.555303,-73.140124
+e-barrio-la-libertad-1,Barrio La Libertad,6.558275,-73.151511
+e-calle-10-con-carrera-10-1,Calle 10 con Carrera 10,6.553234,-73.131722
+e-calle-11-con-carrera-3-1,Calle 11 con Carrera 3,6.558505,-73.129607
+e-calle-11-con-carrera-9-1,Calle 11 con Carrera 9,6.554379,-73.132146
+e-calle-12-con-avenida-santander-1,Calle 12 con Avenida Santander (Clínica Santa Cruz de la Loma),6.552595,-73.134447
+e-calle-13-con-carrera-11-1,Calle 13 con Carrera 11,6.554122,-73.134545
+e-calle-13-con-carrera-5-1,Calle 13 con Carrera 5 (Colegio San José de Guanentá),6.558208,-73.132051
+e-calle-13-con-carrera-9-1,Calle 13 con Carrera 9,6.555532,-73.133699
+e-calle-14-con-carrera-3-1,Calle 14 con Carrera 3,6.560423,-73.131308
+e-calle-14-con-carrera-5-1,Calle 14 con Carrera 5,6.558839,-73.132516
+e-calle-15-con-carrera-11-1,Calle 15 con Carrera 11,6.554967,-73.136000
+e-calle-15-con-carrera-6-1,Calle 15 con Carrera 6,6.558318,-73.133965
+e-calle-15-con-carrera-8-1,Calle 15 con Carrera 8,6.556989,-73.134759
+e-calle-16-con-carrera-7-1,Calle 16 con Carrera 7,6.558093,-73.134804
+e-calle-18-con-carrera-6-1,Calle 18 con Carrera 6,6.559439,-73.135936
+e-calle-20-con-carrera-3a-1,Calle 20 con Carrera 3A,6.562456,-73.136788
+e-calle-20-con-carrera-4-1,Calle 20 con Carrera 4,6.561530,-73.136451
+e-calle-20-con-carrera-9-1,Calle 20 con Carrera 9,6.558631,-73.138465
+e-calle-20-con-transversal-21-1,Calle 20 con Transversal 21,6.555751,-73.141585
+e-calle-20d-con-carrera-8-1,Calle 20D con Carrera 8,6.559853,-73.138976
+e-calle-20d-con-carrera-9-1,Calle 20D con Carrera 9,6.558916,-73.139312
+e-calle-21a-con-carrera-4-1,Calle 21A con Carrera 4,6.562364,-73.138400
+e-calle-22-con-carrera-10-1,Calle 22 con Carrera 10 (SENA),6.558773,-73.140375
+e-calle-22-con-carrera-6c-1,Calle 22 con Carrera 6C,6.561154,-73.139631
+e-calle-22a-con-carrera-4-1,Calle 22A con Carrera 4,6.562556,-73.139178
+e-calle-24-con-carrera-15-1,Calle 24 con Carrera 15,6.556059,-73.144976
+e-calle-24-con-carrera-15a-1,Calle 24 con Carrera 15A,6.555476,-73.145029
+e-calle-24-con-carrera-16-1,Calle 24 con Carrera 16,6.555210,-73.145117
+e-calle-25-con-carrera-13a-1,Calle 25 con Carrera 13A,6.557171,-73.145806
+e-calle-25-con-carrera-13a-2,Calle 25 con Carrera 13A,6.557391,-73.145869
+e-calle-25-con-carrera-14a-1,Calle 25 con Carrera 14A,6.556489,-73.145886
+e-calle-26-con-carrera-7b-1,Calle 26 con Carrera 7B,6.564722,-73.145694
+e-calle-27-con-carrera-7b-1,Calle 27 con Carrera 7B,6.564758,-73.146053
+e-calle-29-con-carrera-13-1,Calle 29 con Carrera 13,6.557867,-73.147264
+e-calle-32-con-calle-31b-1,Calle 32 con Calle 31B,6.556517,-73.150143
+e-calle-5-con-carrera-6-1,Calle 5 con Carrera 6,6.554324,-73.125918
+e-calle-5-con-carrera-6-2,Calle 5 con Carrera 6,6.554098,-73.125946
+e-calle-6-con-carrera-7-1,Calle 6 con Carrera 7,6.553924,-73.126781
+e-calle-7-con-carrera-5-1,Calle 7 con Carrera 5,6.555185,-73.126902
+e-calle-7a-con-calle-27-1,Calle 7A con Calle 27,6.565044,-73.145868
+e-calle-8a-con-carrera-8-1,Calle 8A con Carrera 8,6.554114,-73.129361
+e-carrera-10-con-calle-10-1,Carrera 10 con Calle 10,6.553112,-73.131616
+e-carrera-10-con-calle-11-1,Carrera 10 con Calle 11,6.553629,-73.132520
+e-carrera-10-con-calle-12-1,Carrera 10 con Calle 12,6.554174,-73.133312
+e-carrera-10-con-calle-13-1,Carrera 10 con Calle 13 (Parque Principal),6.554695,-73.134031
+e-carrera-10-con-calle-16-1,Carrera 10 con Calle 16,6.555973,-73.135919
+e-carrera-10-con-calle-19-1,Carrera 10 con Calle 19,6.557325,-73.138128
+e-carrera-10-con-calle-22-1,Carrera 10 con Calle 22 (SENA),6.558633,-73.140249
+e-carrera-10-con-calle-8-1,Carrera 10 con Calle 8,6.552328,-73.129748
+e-carrera-11-con-calle-11-1,Carrera 11 con Calle 11,6.553080,-73.133123
+e-carrera-11-con-calle-12-1,Carrera 11 con Calle 12,6.553510,-73.133890
+e-carrera-11-con-calle-14-1,Carrera 11 con Calle 14,6.554544,-73.135425
+e-carrera-11-con-calle-17-1,Carrera 11 con Calle 17,6.555806,-73.137201
+e-carrera-11-con-calle-20-1,Carrera 11 con Calle 20,6.557173,-73.139433
+e-carrera-12-cerca-de-calle-4-1,"Carrera 12, cerca de Calle 4",6.544610,-73.127777
+e-carrera-12-cerca-de-calle-6b-1,"Carrera 12, cerca de Calle 6B",6.543471,-73.127555
+e-carrera-12-cerca-de-calle-9-2,"Carrera 12, cerca de Calle 9",6.550177,-73.130878
+e-carrera-12-cerca-de-via-a-provivienda-1,"Carrera 12, cerca de Vía a Provivienda",6.548811,-73.129755
+e-carrera-12-cerca-de-via-a-provivienda-2,"Carrera 12, cerca de Vía a Provivienda",6.548316,-73.129477
+e-carrera-12-cerca-de-via-a-provivienda-3,"Carrera 12, cerca de Vía a Provivienda",6.546502,-73.128488
+e-carrera-12-con-calle-1a-sur-1,Carrera 12 con Calle 1A Sur,6.540027,-73.127250
+e-carrera-12-con-calle-6a-1,Carrera 12 con Calle 6A,6.542551,-73.127373
+e-carrera-12-con-calle-7-1,Carrera 12 con Calle 7,6.541043,-73.127223
+e-carrera-12-con-calle-9-1,Carrera 12 con Calle 9,6.551212,-73.131667
+e-carrera-12-con-via-a-provivienda-1,Carrera 12 con Vía a Provivienda,6.546708,-73.128541
+e-carrera-12a-con-calle-31a-1,Carrera 12A con Calle 31A,6.558341,-73.149853
+e-carrera-12d-con-calle-32a-1,Carrera 12D con Calle 32A,6.557059,-73.150707
+e-carrera-12d-con-calle-32a-2,Carrera 12D con Calle 32A,6.556906,-73.150877
+e-carrera-13-con-calle-14-1,Carrera 13 con Calle 14,6.553162,-73.136339
+e-carrera-13-con-calle-15-1,Carrera 13 con Calle 15,6.553562,-73.136798
+e-carrera-13-con-calle-20-1,Carrera 13 con Calle 20,6.554061,-73.140832
+e-carrera-13-con-calle-29-1,Carrera 13 con Calle 29,6.557968,-73.147394
+e-carrera-13-con-calle-31a-1,Carrera 13 con Calle 31A,6.558410,-73.149637
+e-carrera-13-con-carrera-15-1,Carrera 13 con Carrera 15,6.554149,-73.140688
+e-carrera-13a-con-calle-14-1,Carrera 13A con Calle 14,6.556624,-73.143622
+e-carrera-14-con-calle-17-1,Carrera 14 con Calle 17 (Sagrada Familia),6.553865,-73.138319
+e-carrera-14-con-calle-18-1,Carrera 14 con Calle 18 (Sagrada Familia),6.554215,-73.138671
+e-carrera-14-con-carrera-12a-1,Carrera 14 con Carrera 12A,6.554828,-73.140034
+e-carrera-14a-con-calle-30-1,Carrera 14A con Calle 30,6.556474,-73.148281
+e-carrera-14a-con-calle-30a-1,Carrera 14A con Calle 30A,6.556361,-73.148862
+e-carrera-16-con-calle-16-1,Carrera 16 con Calle 16,6.552564,-73.138789
+e-carrera-16-con-calle-25-1,Carrera 16 con Calle 25,6.555718,-73.145984
+e-carrera-17-con-calle-12-1,Carrera 17 con Calle 12,6.549845,-73.135895
+e-carrera-17-con-calle-12-2,Carrera 17 con Calle 12,6.549931,-73.136107
+e-carrera-17-con-calle-14-1,Carrera 17 con Calle 14,6.551266,-73.137624
+e-carrera-17-con-calle-14-2,Carrera 17 con Calle 14,6.551350,-73.137837
+e-carrera-17-con-calle-18-1,Carrera 17 con Calle 18,6.552706,-73.139531
+e-carrera-18-con-calle-23-1,Carrera 18 con Calle 23,6.553496,-73.143729
+e-carrera-18-con-calle-23-2,Carrera 18 con Calle 23,6.553632,-73.143520
+e-carrera-19-con-calle-16-1,Carrera 19 con Calle 16,6.551647,-73.139498
+e-carrera-19-con-calle-17-1,Carrera 19 con Calle 17,6.551963,-73.139692
+e-carrera-19-con-calle-20-1,Carrera 19 con Calle 20,6.553012,-73.141552
+e-carrera-19-con-calle-21-1,Carrera 19 con Calle 21,6.553161,-73.141529
+e-carrera-21-con-calle-11a-1,Carrera 21 con Calle 11A,6.548422,-73.136787
+e-carrera-21-con-calle-11a-2,Carrera 21 con Calle 11A,6.548336,-73.136575
+e-carrera-21-con-calle-13b-1,Carrera 21 con Calle 13B,6.549913,-73.138556
+e-carrera-21-con-calle-14-1,Carrera 21 con Calle 14,6.550067,-73.138624
+e-carrera-27-con-calle-2-sur-1,Carrera 27 con Calle 2 Sur,6.540352,-73.131919
+e-carrera-3-con-calle-11-1,Carrera 3 con Calle 11,6.558681,-73.129630
+e-carrera-3-con-calle-14-1,Carrera 3 con Calle 14,6.560227,-73.131288
+e-carrera-3-con-calle-7-1,Carrera 3 con Calle 7,6.555910,-73.126457
+e-carrera-3-con-calle-7-2,Carrera 3 con Calle 7,6.556672,-73.126332
+e-carrera-3-con-calle-9a-1,Carrera 3 con Calle 9A,6.557706,-73.128120
+e-carrera-3a-con-calle-20b-1,Carrera 3A con Calle 20B,6.562849,-73.137258
+e-carrera-5-con-calle-10-1,Carrera 5 con Calle 10 (Hospital),6.557101,-73.129982
+e-carrera-5-con-calle-10-2,Carrera 5 con Calle 10 (Hospital),6.557053,-73.129759
+e-carrera-5-con-calle-12-1,Carrera 5 con Calle 12,6.557890,-73.131100
+e-carrera-5-con-calle-13-1,Carrera 5 con Calle 13 (Colegio San José de Guanentá),6.558388,-73.131932
+e-carrera-5-con-calle-17a-1,Carrera 5 con Calle 17A,6.560027,-73.135251
+e-carrera-5-con-calle-2b-1,Carrera 5 con Calle 2B,6.555150,-73.123530
+e-carrera-5-con-calle-2b-2,Carrera 5 con Calle 2B,6.555292,-73.123351
+e-carrera-5-con-calle-3b-1,Carrera 5 con Calle 3B,6.554981,-73.124200
+e-carrera-5-con-calle-5-1,Carrera 5 con Calle 5,6.554689,-73.125833
+e-carrera-5-con-calle-5-2,Carrera 5 con Calle 5,6.554658,-73.125606
+e-carrera-5-con-calle-6-a-1,Carrera 5 con Calle 6 A,6.555082,-73.126417
+e-carrera-5-con-calle-8-1,Carrera 5 con Calle 8,6.555763,-73.127786
+e-carrera-5-con-calle-8-2,Carrera 5 con Calle 8,6.555727,-73.127558
+e-carrera-5-con-calle-8a-1,Carrera 5 con Calle 8A,6.555971,-73.128027
+e-carrera-5a-con-calle-10-1,Carrera 5A con Calle 10,6.556683,-73.129939
+e-carrera-6-con-calle-12-1,Carrera 6 con Calle 12,6.557058,-73.131588
+e-carrera-6-con-calle-12-2,Carrera 6 con Calle 12,6.557106,-73.131812
+e-carrera-6-con-calle-14-1,Carrera 6 con Calle 14,6.557920,-73.132960
+e-carrera-6-con-calle-15-1,Carrera 6 con Calle 15,6.558454,-73.134051
+e-carrera-6-con-calle-15-2,Carrera 6 con Calle 15,6.558412,-73.133826
+e-carrera-6-con-calle-17-1,Carrera 6 con Calle 17,6.559077,-73.135017
+e-carrera-6-con-calle-18-1,Carrera 6 con Calle 18,6.559529,-73.135797
+e-carrera-6b-con-calle-20c-1,Carrera 6B con Calle 20C,6.560847,-73.138006
+e-carrera-7-con-calle-17-1,Carrera 7 con Calle 17,6.558415,-73.135441
+e-carrera-7-con-calle-17-2,Carrera 7 con Calle 17,6.558481,-73.135660
+e-carrera-7-con-calle-19-1,Carrera 7 con Calle 19,6.559469,-73.136783
+e-carrera-7-con-calle-20-1,Carrera 7 con Calle 20,6.559948,-73.137518
+e-carrera-7-con-calle-20a-1,Carrera 7 con Calle 20A,6.560067,-73.138154
+e-carrera-7-con-calle-21-1,Carrera 7 con Calle 21,6.560437,-73.139254
+e-carrera-7-con-calle-21-2,Carrera 7 con Calle 21,6.560427,-73.139026
+e-carrera-7-con-calle-3a-1,Carrera 7 con Calle 3A,6.553582,-73.124894
+e-carrera-7-con-calle-7-1,Carrera 7 con Calle 7,6.554132,-73.127397
+e-carrera-7-con-calle-8-2,Carrera 7 con Calle 8,6.554778,-73.128406
+e-carrera-7-con-calle-8a-1,Carrera 7 con Calle 8A,6.554957,-73.128911
+e-carrera-8-con-calle-10-1,Carrera 8 con Calle 10,6.554837,-73.130788
+e-carrera-8-con-calle-11-1,Carrera 8 con Calle 11,6.555257,-73.131508
+e-carrera-8-con-calle-18-1,Carrera 8 con Calle 18,6.558360,-73.136510
+e-carrera-8-con-calle-27a-1,Carrera 8 con Calle 27A,6.563684,-73.146796
+e-carrera-8-con-calle-28a-1,Carrera 8 con Calle 28A,6.564536,-73.147855
+e-carrera-8-con-calle-4-1,Carrera 8 con Calle 4,6.552659,-73.125944
+e-carrera-9-con-calle-10-1,Carrera 9 con Calle 10,6.554020,-73.131480
+e-carrera-9-con-calle-11-1,Carrera 9 con Calle 11,6.554514,-73.132232
+e-carrera-9-con-calle-13-1,Carrera 9 con Calle 13,6.555452,-73.133830
+e-carrera-9-con-calle-14-1,Carrera 9 con Calle 14,6.555900,-73.134480
+e-carrera-9-con-calle-16-1,Carrera 9 con Calle 16,6.556711,-73.135730
+e-carrera-9-con-calle-19-1,Carrera 9 con Calle 19,6.558113,-73.137883
+e-carrera-9-con-calle-6-1,Carrera 9 con Calle 6,6.552500,-73.127683
+e-carrera-9-con-calle-9-1,Carrera 9 con Calle 9 (Palacio de Justicia),6.553382,-73.130372
+e-cerca-de-via-a-barichara-1,Cerca de Vía a Barichara,6.560606,-73.139876
+e-cerca-de-via-al-aeropuerto-1,Cerca de Vía al Aeropuerto,6.559725,-73.124775
+e-el-jovito-1,El Jovito,6.553574,-73.146412
+e-jose-antonio-galan-1,José Antonio Galán,6.539915,-73.134273
+e-mateguadua-1,Mateguadua,6.522668,-73.125287
+e-meson-del-cuchicute-1,Mesón del Cuchicute,6.552127,-73.155952
+e-paloblanca-1,Paloblanca,6.560107,-73.107268
+e-terminal-de-transportes-1,Terminal de Transportes,6.554591,-73.147299
+e-transversal-12-con-calle-23-1,Transversal 12 con Calle 23,6.557716,-73.144651
+e-transversal-21-con-avenida-santander-1,Transversal 21 con Avenida Santander,6.555294,-73.140320
+e-transversal-21-con-calle-23-1,Transversal 21 con Calle 23,6.557666,-73.144427
+e-transversal-21-con-calle-23a-1,Transversal 21 con Calle 23A,6.557072,-73.143519
+e-transversal-21-con-carrera-15-1,Transversal 21 con Carrera 15,6.556441,-73.142690
+e-transversal-21-con-carrera-15-2,Transversal 21 con Carrera 15,6.556387,-73.142468
+e-transversal-4-con-avenida-ragonessi-1,Transversal 4 con Avenida Ragonessi,6.556755,-73.120805
+e-transversal-4-con-calle-1a-1,Transversal 4 con Calle 1A,6.556719,-73.122440
+e-transversal-4-con-calle-1a-2,Transversal 4 con Calle 1A,6.556659,-73.122660
+e-transversal-4-con-calle-3b-1,Transversal 4 con Calle 3B,6.555666,-73.124456
+e-transversal-4-con-calle-3b-2,Transversal 4 con Calle 3B,6.555549,-73.124648
+e-via-a-barichara-cerca-de-calle-7a-1,"Vía a Barichara, cerca de Calle 7A",6.564253,-73.143486
+e-via-a-barichara-cerca-de-calle-7a-2,"Vía a Barichara, cerca de Calle 7A",6.564457,-73.143937
+e-via-a-barichara-con-calle-22b-1,Vía a Barichara con Calle 22B,6.560849,-73.139974
+e-via-a-barichara-con-calle-22b-2,Vía a Barichara con Calle 22B,6.560968,-73.140169
+e-via-a-barichara-con-calle-29-1,Vía a Barichara con Calle 29,6.562867,-73.141496
+e-via-a-barichara-con-calle-29-2,Vía a Barichara con Calle 29,6.562983,-73.141684
+e-via-a-bucaramanga-cerca-de-transversal-4-1,"Vía a Bucaramanga, cerca de Transversal 4",6.557359,-73.118195
+e-via-a-bucaramanga-cerca-de-via-a-curiti-1,"Vía a Bucaramanga, cerca de Vía a Curití",6.557381,-73.110416
+e-via-a-bucaramanga-cerca-de-via-a-mogotes-1,"Vía a Bucaramanga, cerca de Vía a Mogotes",6.556964,-73.110701
+e-via-a-bucaramanga-con-via-a-curiti-1,Vía a Bucaramanga con Vía a Curití,6.556362,-73.113840
+e-via-a-bucaramanga-con-via-a-mogotes-1,Vía a Bucaramanga con Vía a Mogotes,6.556675,-73.115456
+e-via-a-charala-1,Vía a Charalá,6.532721,-73.125727
+e-via-a-charala-cerca-de-calle-17-1,"Vía a Charalá, cerca de Calle 17",6.527245,-73.125268
+e-via-a-charala-cerca-de-calle-17-2,"Vía a Charalá, cerca de Calle 17",6.531824,-73.125504
+e-via-a-charala-cerca-de-calle-17-3,"Vía a Charalá, cerca de Calle 17",6.527695,-73.125341
+e-via-a-charala-cerca-de-calle-8-sur-1,"Vía a Charalá, cerca de Calle 8 Sur",6.537687,-73.126535
+e-via-a-charala-cerca-de-carrera-12-1,"Vía a Charalá, cerca de Carrera 12",6.536327,-73.126214
+e-via-a-provivienda-cerca-de-calle-7-1,"Vía a Provivienda, cerca de Calle 7",6.545720,-73.131170
+e-via-a-provivienda-cerca-de-calle-7-2,"Vía a Provivienda, cerca de Calle 7",6.545221,-73.129821
+e-via-a-provivienda-cerca-de-calle-7-3,"Vía a Provivienda, cerca de Calle 7",6.545040,-73.131559
+e-via-a-provivienda-cerca-de-carrera-12-1,"Vía a Provivienda, cerca de Carrera 12",6.544148,-73.129224
+e-via-a-provivienda-cerca-de-carrera-12-2,"Vía a Provivienda, cerca de Carrera 12",6.546270,-73.128884
+e-via-a-provivienda-con-carrera-12-1,Vía a Provivienda con Carrera 12,6.546666,-73.128641
+e-via-a-provivienda-con-carrera-24-1,Vía a Provivienda con Carrera 24,6.541936,-73.132625
+e-via-a-provivienda-con-carrera-24-2,Vía a Provivienda con Carrera 24,6.542125,-73.132753
+e-via-a-socorro-cerca-de-carrera-1-1,"Vía a Socorro, cerca de Carrera 1",6.552697,-73.153429
+e-via-al-aeropuerto-cerca-de-carrera-2-1,"Vía al Aeropuerto, cerca de Carrera 2",6.559483,-73.129138
+e-via-al-aeropuerto-cerca-de-carrera-3-1,"Vía al Aeropuerto, cerca de Carrera 3",6.559743,-73.129447
+e-via-al-aeropuerto-con-calle-10-1,Vía al Aeropuerto con Calle 10,6.558929,-73.127253
+e-via-al-aeropuerto-con-calle-8-1,Vía al Aeropuerto con Calle 8,6.559003,-73.125994
+osm-4426210354,Hoja de Tabaco,6.551628,-73.132383

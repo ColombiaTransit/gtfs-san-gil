@@ -1,0 +1,8 @@
+route_id,agency_id,short_name,name,terminus,headsign
+la-libertad,cotrasangil,,La Libertad - Hospital,Barrio La Libertad,Hospital
+mateguadua,cotrasangil,,Mateguadua - Hospital,Mateguadua,Hospital
+tierrero,cotrasangil,,Tierrero: San Gil Plaza - San Martín - Almendros,Mesón del Cuchicute,Almendros
+villa-olimpica,cotrasangil,,Villa Olímpica - Hospital,El Jovito,Hospital
+paloblanca,cootrafonce,,Paloblanca - Centro,Paloblanca,Centro
+galan,cootraguanenta,1,José Antonio Galán - Centro,José Antonio Galán,Centro - Hospital
+san-martin,cootraguanenta,2,San Martín - Almendros,Terminal de Transportes,Almendros
