@@ -1,25 +1,32 @@
 # GTFS San Gil
 
-Research and provisional GTFS for urban public transport in San Gil, Santander, Colombia.
+GTFS feed for the urban buses of San Gil, Santander, Colombia: seven loop routes of Cotrasangil, Cootraguanentá and Cootrafonce.
 
-## Editor draft
+**Download:** https://github.com/ColombiaTransit/gtfs-san-gil/releases/latest/download/gtfs-san-gil.zip
 
-The seven-route, three-operator editor draft was built and checked successfully in [run 48546002522](https://github.com/ColombiaTransit/gtfs-san-gil/actions/runs/48546002522). Download `gtfs-san-gil-editor-draft.zip` from its `san-gil-editor-gtfs` artifact (expires 2026-12-17).
+This feed is unofficial and largely based on estimates. San Gil publishes no stops or timetable, and three of the seven routes follow a mobility plan of 2014. The [release notes](https://github.com/ColombiaTransit/gtfs-san-gil/releases/latest) list all assumptions.
 
-- Cotrasangil: La Libertad, Mateguadua, Tierrero and Villa Olímpica — original geometry, stops and timetable retained.
-- Cootraguanentá: José Antonio Galán and historical Terminal candidate (correspondence with current San Martín–Almendros unverified).
-- Cootrafonce: Paloblanca, including the 2026 extension candidate. Bella Isla remains outside the draft pending contemporary operation evidence.
+## Building and releasing
 
-Seven shapes, nine provisional stops, 21 trip templates and 21 frequency rows. Original four-route rows and calendar were checked against the initial editor draft. MobilityData 9.0.1: zero errors and 22 warnings (21 missing trip_headsign, one missing feed contact information); no system errors.
+```sh
+pip install 'holidays>=0.60,<1'
+python scripts/build_gtfs.py
+```
 
-The new route service assumptions in [proposed-service-expansion.json](research/proposed-service-expansion.json) are consumed by the generator; the file records the approval-stage decisions. Frequencies are 15 minutes for Cotrasangil and 10 minutes for the three additions. Inherited working windows and historical scaled runtimes remain estimates. Colombian holidays are generated with python-holidays. Continuous boarding and dispatch anchor positions remain unverified. This is not a public passenger timetable or a release.
+This writes `build/gtfs-san-gil.zip` from the tables in `data/`. The calendar covers three months from the build date; use `--start` for another date. [PROVENANCE.md](data/PROVENANCE.md) describes every table and how it was made.
 
-## Sources and research
+*Build and validate GTFS* does the same with tests and the MobilityData validator. *Release GTFS* publishes the feed when the data or scripts change on `main`, and every month to extend the calendar. The download address stays the same.
 
-- InfoBusetas public Firebase route endpoint `features/san_gil/rutas.json`.
-- [Cotrasangil route maps](https://cotrasangil.com/contenido/rutas-san-gil).
-- Historical municipal mobility plan, 2014 assessment, supplied PDF; reconstructed route candidates checked against OSM and GraphHopper.
-- [Current operation review](research/current-operation-review.md).
-- [Historical stop-sign inventory](research/pmm-stop-sign-inventory.csv): georeferencing postponed.
+## Research
 
-The build currently depends on source and baseline Actions artifacts expiring in December 2026; archive or replace these dependencies before expiration to maintain repeatability. Source reuse clearance, current route alignments and boarding rules are unresolved. OpenStreetMap contributors (ODbL).
+- [Evidence that the routes run](research/current-operation-review.md) and [service values from the plan of 2014](research/service-expansion-findings.md)
+- [Operators other than Cotrasangil](research/other-operators.md) and [the Paloblanca change of 2026](research/cootrafonce-paloblanca.md)
+- [Boarding rules](research/boarding-rules.md), [leads for stops](research/stop-inventory-leads.md) and [stop signs in the plan of 2014](research/pmm-stop-sign-inventory.csv)
+
+These notes describe workflows, scripts and data that are no longer in the repository. They are in the history, up to commit `95989a7`.
+
+## Next steps
+
+- Get the current route maps of Cootraguanentá when its website works again, or ask the operator.
+- Ask the Secretaría de Tránsito for authorised routes, hours, stops and the current fare.
+- Ask Cootrafonce whether Bella Isla still runs.
